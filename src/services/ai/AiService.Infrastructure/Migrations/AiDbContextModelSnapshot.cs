@@ -156,6 +156,28 @@ namespace AiService.Infrastructure.Migrations
                     b.ToTable("AiToolExecutions", (string)null);
                 });
 
+            modelBuilder.Entity("BitirmeProject.AiService.Domain.Entities.ProcessedEvent", b =>
+                {
+                    b.Property<Guid>("EventId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("EventType")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("character varying(128)");
+
+                    b.Property<DateTime>("ProcessedOn")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.HasKey("EventId");
+
+                    b.HasIndex("EventId")
+                        .IsUnique();
+
+                    b.ToTable("ProcessedEvents", (string)null);
+                });
+
             modelBuilder.Entity("BitirmeProject.AiService.Domain.Entities.AiPlanResult", b =>
                 {
                     b.HasOne("BitirmeProject.AiService.Domain.Entities.AiSession", "Session")
