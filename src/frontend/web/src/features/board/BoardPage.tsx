@@ -516,19 +516,45 @@ export default function BoardPage() {
     }, []);
 
     // ── Assign Sprint ──────────────
+    // The board is read from issue-service's read model, which learns about sprint
+    // membership through IssueAddedToSprint / IssueRemovedFromSprint events that
+    // sprint-service publishes via its outbox (polled every few seconds). Reloading
+    // the board right after the call would read the stale model and undo the change
+    // on screen, so apply it locally instead and only roll back if the call fails.
     const handleAssignSprint = async (issueId: string, sprintId: string) => {
+        const item = board?.items.find(i => i.issueId === issueId);
+        const previousSprintId = item?.sprintId ?? null;
+        const nextSprintId = sprintId || null;
+        if (!item || previousSprintId === nextSprintId) return;
+
+        const setItemSprint = (value: string | null) =>
+            setBoard((prev) =>
+                prev
+                    ? {
+                          ...prev,
+                          items: prev.items.map((i) =>
+                              i.issueId === issueId ? { ...i, sprintId: value } : i
+                          ),
+                      }
+                    : prev
+            );
+
+        setItemSprint(nextSprintId);
+        // sprint-service refuses to add an issue that still belongs to another sprint,
+        // so a move is "remove from the old one, then add to the new one".
+        let confirmedSprintId = previousSprintId;
         try {
-            if (sprintId) {
-                await sprintsApi.addIssue(sprintId, issueId);
-            } else {
-                const item = board?.items.find(i => i.issueId === issueId);
-                if (item?.sprintId) {
-                    await sprintsApi.removeIssue(item.sprintId, issueId);
-                }
+            if (previousSprintId) {
+                await sprintsApi.removeIssue(previousSprintId, issueId);
+                confirmedSprintId = null;
+            }
+            if (nextSprintId) {
+                await sprintsApi.addIssue(nextSprintId, issueId);
+                confirmedSprintId = nextSprintId;
             }
             showToast('Sprint güncellendi!');
-            await loadBoard();
         } catch {
+            setItemSprint(confirmedSprintId);
             showToast('Sprint güncellenirken hata oluştu.', 'error');
         }
     };
