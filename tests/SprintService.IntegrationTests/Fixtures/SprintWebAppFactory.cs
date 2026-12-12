@@ -14,8 +14,7 @@ namespace SprintService.IntegrationTests.Fixtures;
 
 public sealed class SprintWebAppFactory : WebApplicationFactory<Program>, IAsyncLifetime
 {
-    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder()
-        .WithImage("postgres:16-alpine")
+    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder("postgres:16-alpine")
         .WithDatabase("sprint_test")
         .WithUsername("test")
         .WithPassword("test")

@@ -13,8 +13,7 @@ namespace IssueService.IntegrationTests.Fixtures;
 
 public sealed class IssueWebAppFactory : WebApplicationFactory<Program>, IAsyncLifetime
 {
-    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder()
-        .WithImage("postgres:16-alpine")
+    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder("postgres:16-alpine")
         .WithDatabase("issue_test")
         .WithUsername("test")
         .WithPassword("test")

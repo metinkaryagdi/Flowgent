@@ -12,8 +12,7 @@ namespace ProjectService.IntegrationTests.Fixtures;
 
 public sealed class ProjectWebAppFactory : WebApplicationFactory<Program>, IAsyncLifetime
 {
-    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder()
-        .WithImage("postgres:16-alpine")
+    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder("postgres:16-alpine")
         .WithDatabase("project_test")
         .WithUsername("test")
         .WithPassword("test")
