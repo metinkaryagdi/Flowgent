@@ -1,10 +1,10 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
+using Flowgent.IdentityService.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 
-namespace BitirmeProject.IdentityService.Infrastructure.Persistence;
+namespace Flowgent.IdentityService.Infrastructure.Persistence;
 
 public static class AdminUserSeeder
 {
@@ -22,7 +22,7 @@ public static class AdminUserSeeder
             ?? throw new InvalidOperationException(
                 "ADMIN_PASSWORD environment variable is required. Set SEED_ADMIN=false to disable seeding.");
 
-        var adminEmail = configuration["ADMIN_EMAIL"] ?? "admin@bitirme.local";
+        var adminEmail = configuration["ADMIN_EMAIL"] ?? "admin@flowgent.local";
         var adminUserName = configuration["ADMIN_USERNAME"] ?? "admin";
 
         var adminRole = await dbContext.Roles

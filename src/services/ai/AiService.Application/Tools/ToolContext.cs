@@ -1,4 +1,4 @@
-namespace BitirmeProject.AiService.Application.Tools;
+namespace Flowgent.AiService.Application.Tools;
 
 public sealed record ToolContext(
     Guid UserId,

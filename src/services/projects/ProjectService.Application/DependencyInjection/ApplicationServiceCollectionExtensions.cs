@@ -3,10 +3,10 @@ using AutoMapper;
 using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
-using BitirmeProject.ProjectService.Application.Common.Behaviors;
-using BitirmeProject.ProjectService.Application.Common.Mappings;
+using Flowgent.ProjectService.Application.Common.Behaviors;
+using Flowgent.ProjectService.Application.Common.Mappings;
 
-namespace BitirmeProject.ProjectService.Application.DependencyInjection;
+namespace Flowgent.ProjectService.Application.DependencyInjection;
 
 public static class ApplicationServiceCollectionExtensions
 {

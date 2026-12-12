@@ -1,4 +1,4 @@
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.CreateProject;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.CreateProject;
 using FluentAssertions;
 
 namespace ProjectService.UnitTests.Application.Validators;

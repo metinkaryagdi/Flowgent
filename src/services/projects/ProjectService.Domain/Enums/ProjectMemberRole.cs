@@ -1,4 +1,4 @@
-namespace BitirmeProject.ProjectService.Domain.Enums;
+namespace Flowgent.ProjectService.Domain.Enums;
 
 public enum ProjectMemberRole
 {

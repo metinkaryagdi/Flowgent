@@ -1,10 +1,10 @@
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
-using BitirmeProject.SprintService.Domain.Enums;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
+using Flowgent.SprintService.Domain.Enums;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetSprintVelocity;
+namespace Flowgent.SprintService.Application.Features.Sprints.Queries.GetSprintVelocity;
 
 public sealed class GetSprintVelocityQueryHandler : IRequestHandler<GetSprintVelocityQuery, SprintVelocityDto>
 {

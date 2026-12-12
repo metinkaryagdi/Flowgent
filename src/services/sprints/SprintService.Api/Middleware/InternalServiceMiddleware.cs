@@ -1,4 +1,4 @@
-namespace BitirmeProject.SprintService.Api.Middleware;
+namespace Flowgent.SprintService.Api.Middleware;
 
 public sealed class InternalServiceMiddleware
 {

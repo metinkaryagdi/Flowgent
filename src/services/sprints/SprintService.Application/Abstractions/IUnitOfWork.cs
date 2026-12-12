@@ -1,4 +1,4 @@
-namespace BitirmeProject.SprintService.Application.Abstractions;
+namespace Flowgent.SprintService.Application.Abstractions;
 
 public interface IUnitOfWork
 {

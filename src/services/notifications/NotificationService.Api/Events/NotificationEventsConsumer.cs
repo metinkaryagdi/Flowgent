@@ -6,15 +6,15 @@ using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 using RabbitMQ.Client;
 using RabbitMQ.Client.Events;
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Domain.Entities;
-using BitirmeProject.NotificationService.Infrastructure.Persistence;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Domain.Entities;
+using Flowgent.NotificationService.Infrastructure.Persistence;
 using Shared.Abstractions.Messaging;
 using Shared.Common.Logging;
 using Shared.Common.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.NotificationService.Api.Events;
+namespace Flowgent.NotificationService.Api.Events;
 
 public sealed class NotificationEventsConsumer : BackgroundService
 {

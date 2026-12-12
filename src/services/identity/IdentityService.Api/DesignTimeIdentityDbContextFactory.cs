@@ -1,9 +1,9 @@
-using BitirmeProject.IdentityService.Infrastructure.Persistence;
+using Flowgent.IdentityService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Design;
 using Microsoft.Extensions.Configuration;
 
-namespace BitirmeProject.IdentityService.Api;
+namespace Flowgent.IdentityService.Api;
 
 public sealed class DesignTimeIdentityDbContextFactory : IDesignTimeDbContextFactory<IdentityDbContext>
 {

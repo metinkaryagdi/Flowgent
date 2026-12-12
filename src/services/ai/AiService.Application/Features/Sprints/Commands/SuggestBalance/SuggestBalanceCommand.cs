@@ -1,7 +1,7 @@
-using BitirmeProject.AiService.Application.DTOs;
+using Flowgent.AiService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.AiService.Application.Features.Sprints.Commands.SuggestBalance;
+namespace Flowgent.AiService.Application.Features.Sprints.Commands.SuggestBalance;
 
 public sealed record SuggestBalanceCommand(
     Guid SprintId,

@@ -1,7 +1,7 @@
-using BitirmeProject.AiService.Application.DTOs;
+using Flowgent.AiService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.AiService.Application.Features.Issues.Queries.DetectDuplicate;
+namespace Flowgent.AiService.Application.Features.Issues.Queries.DetectDuplicate;
 
 public sealed record DetectDuplicateQuery(
     Guid ProjectId,

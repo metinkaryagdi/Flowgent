@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Application.Abstractions;
+namespace Flowgent.IdentityService.Application.Abstractions;
 
 /// <summary>
 /// Deletes the rows that hang off a user account and would otherwise survive erasure.

@@ -1,13 +1,13 @@
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Application.Common;
-using BitirmeProject.AiService.Application.DTOs;
-using BitirmeProject.AiService.Domain.Entities;
-using BitirmeProject.AiService.Domain.Enums;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.Common;
+using Flowgent.AiService.Application.DTOs;
+using Flowgent.AiService.Domain.Entities;
+using Flowgent.AiService.Domain.Enums;
 using MediatR;
 using Microsoft.Extensions.Logging;
 using System.Text.Json;
 
-namespace BitirmeProject.AiService.Application.Features.Issues.Queries.DetectDuplicate;
+namespace Flowgent.AiService.Application.Features.Issues.Queries.DetectDuplicate;
 
 public sealed class DetectDuplicateQueryHandler : IRequestHandler<DetectDuplicateQuery, DetectDuplicateResultDto>
 {

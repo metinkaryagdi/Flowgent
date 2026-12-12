@@ -1,15 +1,15 @@
 using AutoMapper;
 using System.Text.Json;
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
-using BitirmeProject.SprintService.Application.ReadModels;
-using BitirmeProject.SprintService.Domain.Enums;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.ReadModels;
+using Flowgent.SprintService.Domain.Enums;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.AddIssue;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.AddIssue;
 
 public sealed class AddIssueCommandHandler : IRequestHandler<AddIssueCommand, SprintIssueDto>
 {

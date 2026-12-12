@@ -1,11 +1,11 @@
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Application.DTOs;
-using BitirmeProject.AiService.Domain.Entities;
-using BitirmeProject.AiService.Domain.Enums;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.DTOs;
+using Flowgent.AiService.Domain.Entities;
+using Flowgent.AiService.Domain.Enums;
 using MediatR;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.AiService.Application.Features.Sprints.Commands.GenerateRetrospective;
+namespace Flowgent.AiService.Application.Features.Sprints.Commands.GenerateRetrospective;
 
 public sealed class GenerateRetrospectiveCommandHandler
     : IRequestHandler<GenerateRetrospectiveCommand, RetrospectiveResultDto>

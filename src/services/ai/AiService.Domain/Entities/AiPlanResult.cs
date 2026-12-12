@@ -1,6 +1,6 @@
 using Shared.Abstractions.Domain;
 
-namespace BitirmeProject.AiService.Domain.Entities;
+namespace Flowgent.AiService.Domain.Entities;
 
 public sealed class AiPlanResult : Entity<Guid>
 {

@@ -1,10 +1,10 @@
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Domain.Entities;
-using BitirmeProject.StorageService.Domain.Enums;
-using BitirmeProject.StorageService.Infrastructure.Persistence;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Domain.Entities;
+using Flowgent.StorageService.Domain.Enums;
+using Flowgent.StorageService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.StorageService.Infrastructure.Repositories;
+namespace Flowgent.StorageService.Infrastructure.Repositories;
 
 public sealed class StorageRepository : IStorageRepository
 {

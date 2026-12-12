@@ -1,4 +1,4 @@
-namespace BitirmeProject.AiService.Infrastructure.Options;
+namespace Flowgent.AiService.Infrastructure.Options;
 
 public sealed class InternalServiceOptions
 {

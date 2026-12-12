@@ -1,14 +1,14 @@
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Infrastructure.Clients;
-using BitirmeProject.SprintService.Infrastructure.Persistence;
-using BitirmeProject.SprintService.Infrastructure.Repositories;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Infrastructure.Clients;
+using Flowgent.SprintService.Infrastructure.Persistence;
+using Flowgent.SprintService.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Shared.Abstractions.Messaging;
 
-namespace BitirmeProject.SprintService.Infrastructure.DependencyInjection;
+namespace Flowgent.SprintService.Infrastructure.DependencyInjection;
 
 public static class ServiceCollectionExtensions
 {

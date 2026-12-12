@@ -1,14 +1,14 @@
 using AutoMapper;
 using System.Text.Json;
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
-using BitirmeProject.SprintService.Domain.Enums;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
+using Flowgent.SprintService.Domain.Enums;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.RemoveIssue;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.RemoveIssue;
 
 public sealed class RemoveIssueCommandHandler : IRequestHandler<RemoveIssueCommand, SprintIssueDto>
 {

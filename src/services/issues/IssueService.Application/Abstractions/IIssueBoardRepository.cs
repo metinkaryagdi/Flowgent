@@ -1,6 +1,6 @@
-using BitirmeProject.IssueService.Application.ReadModels;
+using Flowgent.IssueService.Application.ReadModels;
 
-namespace BitirmeProject.IssueService.Application.Abstractions;
+namespace Flowgent.IssueService.Application.Abstractions;
 
 public interface IIssueBoardRepository
 {

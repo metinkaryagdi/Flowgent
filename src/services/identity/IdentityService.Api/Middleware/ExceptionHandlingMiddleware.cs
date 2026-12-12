@@ -1,10 +1,10 @@
 using System.Net;
 using System.Text.Json;
-using BitirmeProject.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.Common;
 using FluentValidation;
 using Microsoft.AspNetCore.Mvc;
 
-namespace BitirmeProject.IdentityService.Api.Middleware;
+namespace Flowgent.IdentityService.Api.Middleware;
 
 public sealed class ExceptionHandlingMiddleware
 {

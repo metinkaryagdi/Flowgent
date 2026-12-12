@@ -1,8 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using Shared.Abstractions.Messaging;
-using BitirmeProject.NotificationService.Infrastructure.Persistence;
+using Flowgent.NotificationService.Infrastructure.Persistence;
 
-namespace BitirmeProject.NotificationService.Infrastructure.Repositories;
+namespace Flowgent.NotificationService.Infrastructure.Repositories;
 
 public sealed class OutboxRepository : IOutboxRepository
 {

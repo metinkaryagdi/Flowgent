@@ -1,6 +1,6 @@
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.DTOs;
 
-namespace BitirmeProject.IssueService.Application.Abstractions;
+namespace Flowgent.IssueService.Application.Abstractions;
 
 public interface IStorageServiceClient
 {

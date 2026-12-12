@@ -56,7 +56,7 @@ services:
       ai-db:
         condition: service_healthy
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:

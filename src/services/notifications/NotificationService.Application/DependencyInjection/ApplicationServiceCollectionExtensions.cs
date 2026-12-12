@@ -2,10 +2,10 @@ using AutoMapper;
 using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
-using BitirmeProject.NotificationService.Application.Common.Behaviors;
-using BitirmeProject.NotificationService.Application.Common.Mappings;
+using Flowgent.NotificationService.Application.Common.Behaviors;
+using Flowgent.NotificationService.Application.Common.Mappings;
 
-namespace BitirmeProject.NotificationService.Application.DependencyInjection;
+namespace Flowgent.NotificationService.Application.DependencyInjection;
 
 public static class ApplicationServiceCollectionExtensions
 {

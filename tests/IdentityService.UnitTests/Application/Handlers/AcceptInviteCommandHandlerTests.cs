@@ -1,8 +1,8 @@
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Features.Invites.Commands.AcceptInvite;
-using BitirmeProject.IdentityService.Domain.Entities;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Features.Invites.Commands.AcceptInvite;
+using Flowgent.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Enums;
 using FluentAssertions;
 using NSubstitute;
 
@@ -110,11 +110,11 @@ public sealed class AcceptInviteCommandHandlerTests
 
         var defaultRole = new Role("Member");
         roleRepo.GetByNameAsync("Member", Arg.Any<CancellationToken>()).Returns(defaultRole);
-        mapper.Map<BitirmeProject.IdentityService.Application.DTOs.UserDto>(Arg.Any<User>())
+        mapper.Map<Flowgent.IdentityService.Application.DTOs.UserDto>(Arg.Any<User>())
             .Returns(call =>
             {
                 var user = call.Arg<User>();
-                return new BitirmeProject.IdentityService.Application.DTOs.UserDto
+                return new Flowgent.IdentityService.Application.DTOs.UserDto
                 {
                     Id = user.Id,
                     UserName = user.UserName,

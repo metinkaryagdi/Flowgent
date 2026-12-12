@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Domain.Common;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Domain.Common;
+using Flowgent.IdentityService.Domain.Enums;
 
-namespace BitirmeProject.IdentityService.Domain.Entities;
+namespace Flowgent.IdentityService.Domain.Entities;
 
 public class InviteToken : BaseEntity
 {

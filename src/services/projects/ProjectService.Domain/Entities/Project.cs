@@ -1,6 +1,6 @@
 using Shared.Abstractions.Domain;
 
-namespace BitirmeProject.ProjectService.Domain.Entities;
+namespace Flowgent.ProjectService.Domain.Entities;
 
 public sealed class Project : AggregateRoot<Guid>
 {

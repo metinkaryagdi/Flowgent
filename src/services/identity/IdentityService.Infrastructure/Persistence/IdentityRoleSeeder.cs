@@ -1,9 +1,9 @@
-using BitirmeProject.IdentityService.Application.Common;
-using BitirmeProject.IdentityService.Domain.Common;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Common;
+using Flowgent.IdentityService.Domain.Common;
+using Flowgent.IdentityService.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.IdentityService.Infrastructure.Persistence;
+namespace Flowgent.IdentityService.Infrastructure.Persistence;
 
 public static class IdentityRoleSeeder
 {

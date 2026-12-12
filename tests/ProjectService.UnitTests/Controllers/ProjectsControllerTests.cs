@@ -1,12 +1,12 @@
 using System.Security.Claims;
-using BitirmeProject.ProjectService.Api.Controllers;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.DTOs;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.AddMember;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.CreateProject;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.UpdateProject;
-using BitirmeProject.ProjectService.Domain.Entities;
-using BitirmeProject.ProjectService.Domain.Enums;
+using Flowgent.ProjectService.Api.Controllers;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.AddMember;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.CreateProject;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.UpdateProject;
+using Flowgent.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Domain.Enums;
 using FluentAssertions;
 using MediatR;
 using Microsoft.AspNetCore.Http;
@@ -60,7 +60,7 @@ public sealed class ProjectsControllerTests
         var id = Guid.NewGuid();
         projectRepository.GetByIdAsync(Arg.Any<Guid>(), Arg.Any<CancellationToken>())
             .Returns((Project?)null);
-        mediator.Send(Arg.Any<BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetProjectById.GetProjectByIdQuery>())
+        mediator.Send(Arg.Any<Flowgent.ProjectService.Application.Features.Projects.Queries.GetProjectById.GetProjectByIdQuery>())
             .Returns((ProjectDto?)null);
 
         var result = await controller.GetById(id);

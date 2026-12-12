@@ -1,6 +1,6 @@
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Commands.DeleteMyAccount;
+namespace Flowgent.IdentityService.Application.Features.Users.Commands.DeleteMyAccount;
 
 /// <summary>
 /// Self-service account erasure. The password is re-checked here even though the caller

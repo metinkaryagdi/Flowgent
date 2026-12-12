@@ -1,4 +1,4 @@
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
 using FluentAssertions;
 
 namespace NotificationService.UnitTests.Application.Validators;

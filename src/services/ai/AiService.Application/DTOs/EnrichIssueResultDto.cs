@@ -1,4 +1,4 @@
-namespace BitirmeProject.AiService.Application.DTOs;
+namespace Flowgent.AiService.Application.DTOs;
 
 public sealed class EnrichIssueResultDto
 {

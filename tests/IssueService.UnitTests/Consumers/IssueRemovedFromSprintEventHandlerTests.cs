@@ -1,8 +1,8 @@
-using BitirmeProject.IssueService.Api.Events.Handlers;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.ReadModels;
-using BitirmeProject.IssueService.Domain.Entities;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Api.Events.Handlers;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.ReadModels;
+using Flowgent.IssueService.Domain.Entities;
+using Flowgent.IssueService.Domain.Enums;
 using FluentAssertions;
 using Microsoft.Extensions.Logging;
 using NSubstitute;

@@ -1,19 +1,19 @@
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Login;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Refresh;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Register;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.ResendVerification;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Revoke;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.VerifyEmail;
-using BitirmeProject.IdentityService.Application.Options;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Login;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Refresh;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Register;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.ResendVerification;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Revoke;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.VerifyEmail;
+using Flowgent.IdentityService.Application.Options;
 using System.IdentityModel.Tokens.Jwt;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 
-namespace BitirmeProject.IdentityService.Api.Controllers;
+namespace Flowgent.IdentityService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/identity")]

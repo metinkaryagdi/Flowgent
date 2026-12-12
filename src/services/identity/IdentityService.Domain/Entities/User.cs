@@ -1,6 +1,6 @@
-using BitirmeProject.IdentityService.Domain.Common;
-using BitirmeProject.IdentityService.Domain.Entities;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Domain.Common;
+using Flowgent.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Enums;
 
 public class User : BaseEntity
 {

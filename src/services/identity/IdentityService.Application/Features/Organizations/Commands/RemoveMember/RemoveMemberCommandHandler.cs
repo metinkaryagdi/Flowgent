@@ -1,8 +1,8 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Domain.Enums;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Organizations.Commands.RemoveMember;
+namespace Flowgent.IdentityService.Application.Features.Organizations.Commands.RemoveMember;
 
 public sealed class RemoveMemberCommandHandler : IRequestHandler<RemoveMemberCommand>
 {

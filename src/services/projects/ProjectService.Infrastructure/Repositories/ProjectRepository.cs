@@ -1,9 +1,9 @@
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Domain.Entities;
-using BitirmeProject.ProjectService.Infrastructure.Persistence;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.ProjectService.Infrastructure.Repositories;
+namespace Flowgent.ProjectService.Infrastructure.Repositories;
 
 public sealed class ProjectRepository : IProjectRepository
 {

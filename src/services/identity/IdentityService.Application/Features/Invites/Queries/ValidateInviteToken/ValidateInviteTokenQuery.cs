@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Invites.Queries.ValidateInviteToken;
+namespace Flowgent.IdentityService.Application.Features.Invites.Queries.ValidateInviteToken;
 
 public sealed record ValidateInviteTokenQuery(Guid Token) : IRequest<ValidateInviteTokenResult?>;
 

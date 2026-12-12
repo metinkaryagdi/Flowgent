@@ -1,8 +1,8 @@
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Domain.Enums;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Invites.Commands.SendInvite;
+namespace Flowgent.IdentityService.Application.Features.Invites.Commands.SendInvite;
 
 public sealed record SendInviteCommand(
     Guid OrganizationId,

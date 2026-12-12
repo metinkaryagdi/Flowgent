@@ -1,23 +1,23 @@
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
-using BitirmeProject.SprintService.Domain.Enums;
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.CompleteSprint;
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.CreateSprint;
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.StartSprint;
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.AddIssue;
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.RemoveIssue;
-using BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetSprintById;
-using BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetSprintIssues;
-using BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetBacklog;
-using BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetActiveSprint;
-using BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetSprintVelocity;
-using BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetSprintsByProject;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
+using Flowgent.SprintService.Domain.Enums;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.CompleteSprint;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.CreateSprint;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.StartSprint;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.AddIssue;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.RemoveIssue;
+using Flowgent.SprintService.Application.Features.Sprints.Queries.GetSprintById;
+using Flowgent.SprintService.Application.Features.Sprints.Queries.GetSprintIssues;
+using Flowgent.SprintService.Application.Features.Sprints.Queries.GetBacklog;
+using Flowgent.SprintService.Application.Features.Sprints.Queries.GetActiveSprint;
+using Flowgent.SprintService.Application.Features.Sprints.Queries.GetSprintVelocity;
+using Flowgent.SprintService.Application.Features.Sprints.Queries.GetSprintsByProject;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.SprintService.Api.Controllers;
+namespace Flowgent.SprintService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/sprints")]

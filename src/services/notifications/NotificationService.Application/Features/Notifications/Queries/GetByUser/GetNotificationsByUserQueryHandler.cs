@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.NotificationService.Application.Features.Notifications.Queries.GetByUser;
+namespace Flowgent.NotificationService.Application.Features.Notifications.Queries.GetByUser;
 
 public sealed class GetNotificationsByUserQueryHandler : IRequestHandler<GetNotificationsByUserQuery, IReadOnlyList<NotificationDto>>
 {

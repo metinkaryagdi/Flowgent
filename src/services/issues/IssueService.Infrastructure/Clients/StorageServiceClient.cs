@@ -1,9 +1,9 @@
 using System.Net.Http.Json;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.IssueService.Infrastructure.Clients;
+namespace Flowgent.IssueService.Infrastructure.Clients;
 
 public sealed class StorageServiceClient : IStorageServiceClient
 {

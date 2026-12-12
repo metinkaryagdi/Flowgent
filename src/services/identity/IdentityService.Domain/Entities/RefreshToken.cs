@@ -1,6 +1,6 @@
-﻿using BitirmeProject.IdentityService.Domain.Common;
+﻿using Flowgent.IdentityService.Domain.Common;
 
-namespace BitirmeProject.IdentityService.Domain.Entities;
+namespace Flowgent.IdentityService.Domain.Entities;
 
 public sealed class RefreshToken : BaseEntity
 {

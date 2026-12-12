@@ -1,16 +1,16 @@
 using System.Text.Json;
 using AutoMapper;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.Common.Mappings;
-using BitirmeProject.ProjectService.Application.DTOs;
-using BitirmeProject.ProjectService.Domain.Entities;
-using BitirmeProject.ProjectService.Domain.Enums;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.Common.Mappings;
+using Flowgent.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Domain.Enums;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Commands.AddMember;
+namespace Flowgent.ProjectService.Application.Features.Projects.Commands.AddMember;
 
 public sealed class AddMemberCommandHandler : IRequestHandler<AddMemberCommand, ProjectDto>
 {

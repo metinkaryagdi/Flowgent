@@ -1,9 +1,9 @@
-using BitirmeProject.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.Abstractions;
 using MediatR;
 using Microsoft.Extensions.Caching.Distributed;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.DeleteIssue;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.DeleteIssue;
 
 public sealed class DeleteIssueCommandHandler : IRequestHandler<DeleteIssueCommand>
 {

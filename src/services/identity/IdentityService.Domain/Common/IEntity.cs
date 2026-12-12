@@ -1,4 +1,4 @@
-﻿namespace BitirmeProject.IdentityService.Domain.Common;
+﻿namespace Flowgent.IdentityService.Domain.Common;
 
 public interface IEntity
 {

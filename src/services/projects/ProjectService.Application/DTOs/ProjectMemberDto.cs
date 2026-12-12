@@ -1,6 +1,6 @@
-using BitirmeProject.ProjectService.Domain.Enums;
+using Flowgent.ProjectService.Domain.Enums;
 
-namespace BitirmeProject.ProjectService.Application.DTOs;
+namespace Flowgent.ProjectService.Application.DTOs;
 
 public sealed class ProjectMemberDto
 {

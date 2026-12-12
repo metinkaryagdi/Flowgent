@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.Login;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.Login;
 
 public sealed record LoginCommand(
     string UserNameOrEmail,

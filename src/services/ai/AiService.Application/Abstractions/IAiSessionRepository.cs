@@ -1,6 +1,6 @@
-using BitirmeProject.AiService.Domain.Entities;
+using Flowgent.AiService.Domain.Entities;
 
-namespace BitirmeProject.AiService.Application.Abstractions;
+namespace Flowgent.AiService.Application.Abstractions;
 
 public interface IAiSessionRepository
 {

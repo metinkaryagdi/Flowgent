@@ -1,4 +1,4 @@
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.StartSprint;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.StartSprint;
 using FluentAssertions;
 
 namespace SprintService.UnitTests.Application.Validators;

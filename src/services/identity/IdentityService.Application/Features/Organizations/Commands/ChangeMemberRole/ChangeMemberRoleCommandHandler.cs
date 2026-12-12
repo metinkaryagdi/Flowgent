@@ -1,8 +1,8 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Domain.Enums;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Organizations.Commands.ChangeMemberRole;
+namespace Flowgent.IdentityService.Application.Features.Organizations.Commands.ChangeMemberRole;
 
 public sealed class ChangeMemberRoleCommandHandler : IRequestHandler<ChangeMemberRoleCommand>
 {

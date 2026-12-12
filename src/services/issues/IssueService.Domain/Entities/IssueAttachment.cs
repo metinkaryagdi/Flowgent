@@ -1,4 +1,4 @@
-namespace BitirmeProject.IssueService.Domain.Entities;
+namespace Flowgent.IssueService.Domain.Entities;
 
 public sealed class IssueAttachment
 {

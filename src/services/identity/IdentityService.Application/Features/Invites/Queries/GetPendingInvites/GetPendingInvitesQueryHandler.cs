@@ -1,10 +1,10 @@
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Domain.Enums;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Invites.Queries.GetPendingInvites;
+namespace Flowgent.IdentityService.Application.Features.Invites.Queries.GetPendingInvites;
 
 public sealed class GetPendingInvitesQueryHandler
     : IRequestHandler<GetPendingInvitesQuery, IReadOnlyList<InviteDto>>

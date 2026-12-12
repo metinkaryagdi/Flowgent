@@ -1,11 +1,11 @@
-using BitirmeProject.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.Abstractions;
 using Microsoft.Extensions.Logging;
 using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 
-namespace BitirmeProject.AiService.Infrastructure.Clients;
+namespace Flowgent.AiService.Infrastructure.Clients;
 
 public sealed class OllamaClient : IOllamaClient
 {

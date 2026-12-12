@@ -1,4 +1,4 @@
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.AddIssue;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.AddIssue;
 using FluentAssertions;
 
 namespace SprintService.UnitTests.Application.Validators;

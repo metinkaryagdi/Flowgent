@@ -1,10 +1,10 @@
-using BitirmeProject.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.Abstractions;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.IssueService.Api.Events.Handlers;
+namespace Flowgent.IssueService.Api.Events.Handlers;
 
 public sealed class IssueAddedToSprintEventHandler : IEventHandler<IssueAddedToSprintEvent>
 {

@@ -1,14 +1,14 @@
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Infrastructure.Email;
-using BitirmeProject.NotificationService.Infrastructure.Persistence;
-using BitirmeProject.NotificationService.Infrastructure.Repositories;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Infrastructure.Email;
+using Flowgent.NotificationService.Infrastructure.Persistence;
+using Flowgent.NotificationService.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Shared.Abstractions.Messaging;
 
-namespace BitirmeProject.NotificationService.Infrastructure.DependencyInjection;
+namespace Flowgent.NotificationService.Infrastructure.DependencyInjection;
 
 public static class ServiceCollectionExtensions
 {

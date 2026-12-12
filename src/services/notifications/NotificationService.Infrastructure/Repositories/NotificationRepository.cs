@@ -1,10 +1,10 @@
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Domain.Entities;
-using BitirmeProject.NotificationService.Domain.Enums;
-using BitirmeProject.NotificationService.Infrastructure.Persistence;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Domain.Entities;
+using Flowgent.NotificationService.Domain.Enums;
+using Flowgent.NotificationService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.NotificationService.Infrastructure.Repositories;
+namespace Flowgent.NotificationService.Infrastructure.Repositories;
 
 public sealed class NotificationRepository : INotificationRepository
 {

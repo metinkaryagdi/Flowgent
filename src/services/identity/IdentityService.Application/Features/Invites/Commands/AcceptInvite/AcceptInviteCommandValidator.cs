@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.Common;
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Invites.Commands.AcceptInvite;
+namespace Flowgent.IdentityService.Application.Features.Invites.Commands.AcceptInvite;
 
 public sealed class AcceptInviteCommandValidator : AbstractValidator<AcceptInviteCommand>
 {

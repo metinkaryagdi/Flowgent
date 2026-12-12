@@ -1,5 +1,5 @@
 using System;
-using BitirmeProject.IssueService.Infrastructure.Persistence;
+using Flowgent.IssueService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Migrations;
 

@@ -1,7 +1,7 @@
 using System.Security.Cryptography;
 using System.Text;
 
-namespace BitirmeProject.IdentityService.Application.Common;
+namespace Flowgent.IdentityService.Application.Common;
 
 /// <summary>
 /// Provides SHA-256 hashing for refresh tokens.

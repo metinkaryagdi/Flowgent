@@ -1,9 +1,9 @@
-// BitirmeProject — Database Schema (DBML)
+// Flowgent — Database Schema (DBML)
 // dbdiagram.io'da: New Diagram → bu dosyayı yapıştır → PNG/SVG/PDF export
 // Mikroservis mimarisi: TableGroup'lar her servisin kendi DB'sini temsil eder.
 // Servisler arası referanslar yorum satırı olarak işaretlendi (fiziksel FK yok).
 
-Project bitirme_project {
+Project flowgent {
   database_type: 'PostgreSQL'
   Note: 'Mikroservis mimarisi — 7 ayrı veritabanı'
 }

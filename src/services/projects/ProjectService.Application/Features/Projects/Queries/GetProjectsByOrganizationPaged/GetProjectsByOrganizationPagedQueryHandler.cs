@@ -1,10 +1,10 @@
 using AutoMapper;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.Common.Mappings;
-using BitirmeProject.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.Common.Mappings;
+using Flowgent.ProjectService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetProjectsByOrganizationPaged;
+namespace Flowgent.ProjectService.Application.Features.Projects.Queries.GetProjectsByOrganizationPaged;
 
 public sealed class GetProjectsByOrganizationPagedQueryHandler
     : IRequestHandler<GetProjectsByOrganizationPagedQuery, PagedResult<ProjectDto>>

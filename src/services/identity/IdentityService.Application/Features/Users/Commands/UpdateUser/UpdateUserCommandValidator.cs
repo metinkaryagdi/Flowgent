@@ -1,6 +1,6 @@
 ﻿using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Commands.UpdateUser;
+namespace Flowgent.IdentityService.Application.Features.Users.Commands.UpdateUser;
 
 public sealed class UpdateUserCommandValidator
     : AbstractValidator<UpdateUserCommand>

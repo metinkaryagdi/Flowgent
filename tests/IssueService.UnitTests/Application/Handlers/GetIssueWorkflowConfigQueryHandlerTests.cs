@@ -1,5 +1,5 @@
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueWorkflowConfig;
-using BitirmeProject.IssueService.Domain.Workflow;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueWorkflowConfig;
+using Flowgent.IssueService.Domain.Workflow;
 using FluentAssertions;
 
 namespace IssueService.UnitTests.Application.Handlers;

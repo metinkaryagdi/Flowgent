@@ -1,9 +1,9 @@
-﻿using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
+﻿using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
 using AutoMapper;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Commands.UpdateUser;
+namespace Flowgent.IdentityService.Application.Features.Users.Commands.UpdateUser;
 
 public sealed class UpdateUserCommandHandler
     : IRequestHandler<UpdateUserCommand, UserDto?>

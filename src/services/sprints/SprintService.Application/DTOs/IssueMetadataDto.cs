@@ -1,4 +1,4 @@
-namespace BitirmeProject.SprintService.Application.DTOs;
+namespace Flowgent.SprintService.Application.DTOs;
 
 /// <summary>
 /// Minimal issue data fetched from IssueService when the local SprintIssue

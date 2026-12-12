@@ -1,6 +1,6 @@
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueWorkflowConfig;
+namespace Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueWorkflowConfig;
 
 public sealed record GetIssueWorkflowConfigQuery : IRequest<WorkflowConfigDto>;

@@ -1,6 +1,6 @@
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Domain.Enums;
 
-namespace BitirmeProject.IssueService.Application.DTOs;
+namespace Flowgent.IssueService.Application.DTOs;
 
 public sealed class IssueBoardItemDto
 {

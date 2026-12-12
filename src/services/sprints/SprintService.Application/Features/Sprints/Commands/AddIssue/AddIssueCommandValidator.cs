@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.AddIssue;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.AddIssue;
 
 public sealed class AddIssueCommandValidator : AbstractValidator<AddIssueCommand>
 {

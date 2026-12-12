@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetActiveSprint;
+namespace Flowgent.SprintService.Application.Features.Sprints.Queries.GetActiveSprint;
 
 public sealed class GetActiveSprintQueryHandler : IRequestHandler<GetActiveSprintQuery, SprintDto?>
 {

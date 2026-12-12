@@ -1,7 +1,7 @@
-using BitirmeProject.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Application.Abstractions;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.NotificationService.Infrastructure.Email;
+namespace Flowgent.NotificationService.Infrastructure.Email;
 
 public sealed class NoOpEmailSender : IEmailSender
 {

@@ -1,9 +1,9 @@
 using Shared.Abstractions.Domain;
 using Shared.Abstractions.Exceptions;
-using BitirmeProject.IssueService.Domain.Enums;
-using BitirmeProject.IssueService.Domain.Workflow;
+using Flowgent.IssueService.Domain.Enums;
+using Flowgent.IssueService.Domain.Workflow;
 
-namespace BitirmeProject.IssueService.Domain.Entities;
+namespace Flowgent.IssueService.Domain.Entities;
 
 public sealed class Issue : AggregateRoot<Guid>
 {

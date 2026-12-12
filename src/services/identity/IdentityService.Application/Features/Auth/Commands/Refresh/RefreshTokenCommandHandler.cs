@@ -1,14 +1,14 @@
 using System.Security.Cryptography;
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Options;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Options;
+using Flowgent.IdentityService.Domain.Entities;
 using MediatR;
 using Microsoft.Extensions.Options;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.Refresh;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.Refresh;
 
 public sealed class RefreshTokenCommandHandler : IRequestHandler<RefreshTokenCommand, AuthResponseDto>
 {

@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.RemoveIssue;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.RemoveIssue;
 
 public sealed class RemoveIssueCommandValidator : AbstractValidator<RemoveIssueCommand>
 {

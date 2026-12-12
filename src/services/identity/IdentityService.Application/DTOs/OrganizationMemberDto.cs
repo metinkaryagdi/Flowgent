@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Application.DTOs;
+namespace Flowgent.IdentityService.Application.DTOs;
 
 public sealed class OrganizationMemberDto
 {

@@ -1,9 +1,9 @@
-using BitirmeProject.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.Abstractions;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.StorageService.Api.Background;
+namespace Flowgent.StorageService.Api.Background;
 
 public sealed class StorageOrphanCleanupService : BackgroundService
 {

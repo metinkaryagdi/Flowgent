@@ -1,6 +1,6 @@
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Domain.Enums;
 
-namespace BitirmeProject.IssueService.Domain.Workflow;
+namespace Flowgent.IssueService.Domain.Workflow;
 
 public static class IssueWorkflow
 {

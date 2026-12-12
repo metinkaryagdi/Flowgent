@@ -1,4 +1,4 @@
-namespace BitirmeProject.AiService.Domain.Entities;
+namespace Flowgent.AiService.Domain.Entities;
 
 public sealed class ProcessedEvent
 {

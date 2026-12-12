@@ -1,4 +1,4 @@
-namespace BitirmeProject.AiService.Application.Abstractions;
+namespace Flowgent.AiService.Application.Abstractions;
 
 /// <summary>
 /// Chat-format mesaj — Ollama /api/chat endpoint'i ile training dataset'inin

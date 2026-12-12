@@ -1,8 +1,8 @@
-using BitirmeProject.SprintService.Domain.Enums;
-using BitirmeProject.SprintService.Application.DTOs;
+using Flowgent.SprintService.Domain.Enums;
+using Flowgent.SprintService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.CompleteSprint;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.CompleteSprint;
 
 public sealed record CompleteSprintCommand(
     Guid SprintId,

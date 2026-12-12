@@ -1,10 +1,10 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
 using MediatR;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Commands.DeleteMyAccount;
+namespace Flowgent.IdentityService.Application.Features.Users.Commands.DeleteMyAccount;
 
 public sealed class DeleteMyAccountCommandHandler : IRequestHandler<DeleteMyAccountCommand, Unit>
 {

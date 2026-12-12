@@ -1,18 +1,18 @@
 ﻿using System.Text.Json;
 using System.Diagnostics;
 using AutoMapper;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.Common.Mappings;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Application.ReadModels;
-using BitirmeProject.IssueService.Domain.Entities;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.Common.Mappings;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.ReadModels;
+using Flowgent.IssueService.Domain.Entities;
 using MediatR;
 using Microsoft.Extensions.Caching.Distributed;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.CreateIssue;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.CreateIssue;
 
 public sealed class CreateIssueCommandHandler : IRequestHandler<CreateIssueCommand, IssueDto>
 {

@@ -1,6 +1,6 @@
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueComments;
+namespace Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueComments;
 
 public sealed record GetIssueCommentsQuery(Guid IssueId) : IRequest<IReadOnlyList<IssueCommentDto>>;

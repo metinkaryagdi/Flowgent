@@ -1,9 +1,9 @@
-using BitirmeProject.NotificationService.Api.Background;
-using BitirmeProject.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Api.Background;
+using Flowgent.NotificationService.Application.Abstractions;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 
-namespace BitirmeProject.NotificationService.Api.Health;
+namespace Flowgent.NotificationService.Api.Health;
 
 public sealed class NotificationDeliveryHealthCheck : IHealthCheck
 {

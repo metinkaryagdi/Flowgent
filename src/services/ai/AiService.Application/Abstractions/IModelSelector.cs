@@ -1,4 +1,4 @@
-namespace BitirmeProject.AiService.Application.Abstractions;
+namespace Flowgent.AiService.Application.Abstractions;
 
 /// <summary>
 /// Runtime'da fine-tune ↔ base model arasında geçişi tutar.

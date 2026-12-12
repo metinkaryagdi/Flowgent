@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetTeamMembers;
+namespace Flowgent.ProjectService.Application.Features.Projects.Queries.GetTeamMembers;
 
 public sealed class GetTeamMembersQueryHandler : IRequestHandler<GetTeamMembersQuery, IReadOnlyList<ProjectMemberDto>>
 {

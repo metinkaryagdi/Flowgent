@@ -1,6 +1,6 @@
-using BitirmeProject.NotificationService.Domain.Entities;
+using Flowgent.NotificationService.Domain.Entities;
 
-namespace BitirmeProject.NotificationService.Application.Abstractions;
+namespace Flowgent.NotificationService.Application.Abstractions;
 
 public interface IProcessedEventRepository
 {

@@ -1,4 +1,4 @@
-namespace BitirmeProject.ProjectService.Domain.Entities;
+namespace Flowgent.ProjectService.Domain.Entities;
 
 public sealed class ProjectSummary
 {

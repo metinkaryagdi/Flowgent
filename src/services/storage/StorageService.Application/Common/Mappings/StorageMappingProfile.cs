@@ -1,8 +1,8 @@
 using AutoMapper;
-using BitirmeProject.StorageService.Application.DTOs;
-using BitirmeProject.StorageService.Domain.Entities;
+using Flowgent.StorageService.Application.DTOs;
+using Flowgent.StorageService.Domain.Entities;
 
-namespace BitirmeProject.StorageService.Application.Common.Mappings;
+namespace Flowgent.StorageService.Application.Common.Mappings;
 
 public sealed class StorageMappingProfile : Profile
 {

@@ -2,11 +2,11 @@ using System.Diagnostics;
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Domain.Entities;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Domain.Entities;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.AiService.Application.Tools;
+namespace Flowgent.AiService.Application.Tools;
 
 public sealed record AgentTurn(string Kind, string Content);
 

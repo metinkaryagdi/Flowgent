@@ -1,8 +1,8 @@
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Domain.Enums;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.CreateIssue;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.CreateIssue;
 
 public sealed record CreateIssueCommand(
     Guid ProjectId,

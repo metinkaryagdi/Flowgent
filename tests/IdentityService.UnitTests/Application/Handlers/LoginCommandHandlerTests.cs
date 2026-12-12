@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Login;
-using BitirmeProject.IdentityService.Application.Options;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Login;
+using Flowgent.IdentityService.Application.Options;
+using Flowgent.IdentityService.Domain.Entities;
 using FluentAssertions;
 using Microsoft.Extensions.Options;
 using NSubstitute;

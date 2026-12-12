@@ -1,4 +1,4 @@
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.AddComment;
+using Flowgent.IssueService.Application.Features.Issues.Commands.AddComment;
 using FluentAssertions;
 
 namespace IssueService.UnitTests.Application.Validators;

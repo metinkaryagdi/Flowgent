@@ -1,4 +1,4 @@
-namespace BitirmeProject.StorageService.Api.Background;
+namespace Flowgent.StorageService.Api.Background;
 
 public sealed class StorageCleanupMonitor
 {

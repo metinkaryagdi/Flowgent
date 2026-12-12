@@ -1,22 +1,22 @@
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.DTOs;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.CreateProject;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.DeleteProject;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.AddMember;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.RemoveMember;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.UpdateProject;
-using BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetProjectById;
-using BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetProjectsByUser;
-using BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetProjectsByUserPaged;
-using BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetProjectsByOrganizationPaged;
-using BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetAllProjectsPaged;
-using BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetTeamMembers;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.CreateProject;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.DeleteProject;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.AddMember;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.RemoveMember;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.UpdateProject;
+using Flowgent.ProjectService.Application.Features.Projects.Queries.GetProjectById;
+using Flowgent.ProjectService.Application.Features.Projects.Queries.GetProjectsByUser;
+using Flowgent.ProjectService.Application.Features.Projects.Queries.GetProjectsByUserPaged;
+using Flowgent.ProjectService.Application.Features.Projects.Queries.GetProjectsByOrganizationPaged;
+using Flowgent.ProjectService.Application.Features.Projects.Queries.GetAllProjectsPaged;
+using Flowgent.ProjectService.Application.Features.Projects.Queries.GetTeamMembers;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.ProjectService.Api.Controllers;
+namespace Flowgent.ProjectService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/projects")]

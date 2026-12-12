@@ -1,6 +1,6 @@
-using BitirmeProject.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.DTOs;
 
-namespace BitirmeProject.SprintService.Application.Abstractions;
+namespace Flowgent.SprintService.Application.Abstractions;
 
 public interface IIssueServiceClient
 {

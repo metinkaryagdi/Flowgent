@@ -1,5 +1,5 @@
-using BitirmeProject.ProjectService.Domain.Enums;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.AddMember;
+using Flowgent.ProjectService.Domain.Enums;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.AddMember;
 using FluentAssertions;
 
 namespace ProjectService.UnitTests.Application.Validators;

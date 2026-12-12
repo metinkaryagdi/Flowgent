@@ -1,9 +1,9 @@
 using System.Security.Claims;
-using BitirmeProject.IdentityService.Api.Controllers;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Features.Users.Commands.RegisterUser;
-using BitirmeProject.IdentityService.Application.Features.Users.Commands.UpdateUser;
+using Flowgent.IdentityService.Api.Controllers;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Features.Users.Commands.RegisterUser;
+using Flowgent.IdentityService.Application.Features.Users.Commands.UpdateUser;
 using FluentAssertions;
 using MediatR;
 using Microsoft.AspNetCore.Http;
@@ -57,7 +57,7 @@ public sealed class UsersControllerTests
         {
             ControllerContext = MakeAdminContext()
         };
-        mediator.Send(Arg.Any<BitirmeProject.IdentityService.Application.Features.Users.Queries.GetUserById.GetUserByIdQuery>())
+        mediator.Send(Arg.Any<Flowgent.IdentityService.Application.Features.Users.Queries.GetUserById.GetUserByIdQuery>())
             .Returns((UserDto?)null);
 
         var result = await controller.GetById(Guid.NewGuid());

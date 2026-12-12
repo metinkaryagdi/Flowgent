@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Commands.DeleteMyAccount;
+namespace Flowgent.IdentityService.Application.Features.Users.Commands.DeleteMyAccount;
 
 public sealed class DeleteMyAccountCommandValidator : AbstractValidator<DeleteMyAccountCommand>
 {

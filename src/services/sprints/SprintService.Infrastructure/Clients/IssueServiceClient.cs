@@ -1,10 +1,10 @@
 using System.Net.Http.Json;
 using System.Text.Json;
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.SprintService.Infrastructure.Clients;
+namespace Flowgent.SprintService.Infrastructure.Clients;
 
 public sealed class IssueServiceClient : IIssueServiceClient
 {

@@ -1,4 +1,4 @@
-namespace BitirmeProject.SprintService.Application.DTOs;
+namespace Flowgent.SprintService.Application.DTOs;
 
 public sealed class SprintIssueDto
 {

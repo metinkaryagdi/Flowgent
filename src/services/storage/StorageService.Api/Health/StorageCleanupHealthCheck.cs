@@ -1,7 +1,7 @@
-using BitirmeProject.StorageService.Api.Background;
+using Flowgent.StorageService.Api.Background;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 
-namespace BitirmeProject.StorageService.Api.Health;
+namespace Flowgent.StorageService.Api.Health;
 
 public sealed class StorageCleanupHealthCheck : IHealthCheck
 {

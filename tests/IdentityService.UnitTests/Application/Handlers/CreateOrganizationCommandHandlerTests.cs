@@ -1,7 +1,7 @@
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Features.Organizations.Commands.CreateOrganization;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Features.Organizations.Commands.CreateOrganization;
+using Flowgent.IdentityService.Domain.Entities;
 using FluentAssertions;
 using NSubstitute;
 
@@ -50,11 +50,11 @@ public sealed class CreateOrganizationCommandHandlerTests
 
         var existingOrg = new Organization("Existing Org", userId);
         orgRepo.GetByUserIdAsync(userId, Arg.Any<CancellationToken>()).Returns(existingOrg);
-        mapper.Map<BitirmeProject.IdentityService.Application.DTOs.OrganizationDto>(Arg.Any<Organization>())
+        mapper.Map<Flowgent.IdentityService.Application.DTOs.OrganizationDto>(Arg.Any<Organization>())
             .Returns(call =>
             {
                 var organization = call.Arg<Organization>();
-                return new BitirmeProject.IdentityService.Application.DTOs.OrganizationDto
+                return new Flowgent.IdentityService.Application.DTOs.OrganizationDto
                 {
                     Id = organization.Id,
                     Name = organization.Name,
@@ -79,11 +79,11 @@ public sealed class CreateOrganizationCommandHandlerTests
         var userId = Guid.NewGuid();
         var user = new User("alice", "alice@example.com", "hash");
         userRepo.GetByIdAsync(userId, Arg.Any<CancellationToken>()).Returns(user);
-        mapper.Map<BitirmeProject.IdentityService.Application.DTOs.OrganizationDto>(Arg.Any<Organization>())
+        mapper.Map<Flowgent.IdentityService.Application.DTOs.OrganizationDto>(Arg.Any<Organization>())
             .Returns(call =>
             {
                 var organization = call.Arg<Organization>();
-                return new BitirmeProject.IdentityService.Application.DTOs.OrganizationDto
+                return new Flowgent.IdentityService.Application.DTOs.OrganizationDto
                 {
                     Id = organization.Id,
                     Name = organization.Name,

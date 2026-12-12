@@ -1,7 +1,7 @@
-using BitirmeProject.ProjectService.Application.DTOs;
-using BitirmeProject.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Domain.Entities;
 
-namespace BitirmeProject.ProjectService.Application.Common.Mappings;
+namespace Flowgent.ProjectService.Application.Common.Mappings;
 
 internal static class ProjectDtoFactory
 {

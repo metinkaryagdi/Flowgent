@@ -1,4 +1,4 @@
-namespace BitirmeProject.AiService.Domain.Enums;
+namespace Flowgent.AiService.Domain.Enums;
 
 public enum AiSessionType
 {

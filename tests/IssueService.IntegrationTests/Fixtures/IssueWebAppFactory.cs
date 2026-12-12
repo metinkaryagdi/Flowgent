@@ -1,6 +1,6 @@
 using Xunit;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Infrastructure.Persistence;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Infrastructure.Persistence;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.EntityFrameworkCore;
@@ -48,7 +48,7 @@ public sealed class IssueWebAppFactory : WebApplicationFactory<Program>, IAsyncL
 
             // RabbitMQ hosted servislerini kaldır
             RemoveHostedService<Shared.Common.Messaging.OutboxPublisherService>(services);
-            RemoveHostedService<BitirmeProject.IssueService.Api.Events.SprintEventsConsumer>(services);
+            RemoveHostedService<Flowgent.IssueService.Api.Events.SprintEventsConsumer>(services);
 
             // IEventBus mock
             var eventBusDescriptor = services.SingleOrDefault(d => d.ServiceType == typeof(IEventBus));

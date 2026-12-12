@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace BitirmeProject.AiService.Application.DTOs;
+namespace Flowgent.AiService.Application.DTOs;
 
 public sealed class OllamaEnrichResponse
 {

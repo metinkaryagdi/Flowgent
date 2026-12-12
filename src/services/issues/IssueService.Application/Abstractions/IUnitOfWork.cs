@@ -1,4 +1,4 @@
-namespace BitirmeProject.IssueService.Application.Abstractions;
+namespace Flowgent.IssueService.Application.Abstractions;
 
 public interface IUnitOfWork
 {

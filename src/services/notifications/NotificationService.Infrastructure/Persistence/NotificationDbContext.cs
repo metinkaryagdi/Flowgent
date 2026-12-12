@@ -1,10 +1,10 @@
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Domain.Entities;
-using BitirmeProject.NotificationService.Domain.Enums;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Domain.Entities;
+using Flowgent.NotificationService.Domain.Enums;
 using Microsoft.EntityFrameworkCore;
 using Shared.Abstractions.Messaging;
 
-namespace BitirmeProject.NotificationService.Infrastructure.Persistence;
+namespace Flowgent.NotificationService.Infrastructure.Persistence;
 
 public sealed class NotificationDbContext : DbContext, IUnitOfWork
 {

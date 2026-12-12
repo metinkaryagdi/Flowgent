@@ -1,7 +1,7 @@
-using BitirmeProject.AiService.Domain.Enums;
+using Flowgent.AiService.Domain.Enums;
 using Shared.Abstractions.Domain;
 
-namespace BitirmeProject.AiService.Domain.Entities;
+namespace Flowgent.AiService.Domain.Entities;
 
 public sealed class AiSession : AggregateRoot<Guid>
 {

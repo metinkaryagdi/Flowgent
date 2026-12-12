@@ -1,7 +1,7 @@
-using BitirmeProject.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.CreateSprint;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.CreateSprint;
 
 public sealed record CreateSprintCommand(
     Guid ProjectId,

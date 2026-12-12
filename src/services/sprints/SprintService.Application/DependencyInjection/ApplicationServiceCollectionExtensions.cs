@@ -2,10 +2,10 @@ using AutoMapper;
 using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
-using BitirmeProject.SprintService.Application.Common.Behaviors;
-using BitirmeProject.SprintService.Application.Common.Mappings;
+using Flowgent.SprintService.Application.Common.Behaviors;
+using Flowgent.SprintService.Application.Common.Mappings;
 
-namespace BitirmeProject.SprintService.Application.DependencyInjection;
+namespace Flowgent.SprintService.Application.DependencyInjection;
 
 public static class ApplicationServiceCollectionExtensions
 {

@@ -3,8 +3,8 @@ using AutoMapper;
 using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
-using BitirmeProject.IdentityService.Application.Common.Behaviors;
-using BitirmeProject.IdentityService.Application.Common.Mappings;
+using Flowgent.IdentityService.Application.Common.Behaviors;
+using Flowgent.IdentityService.Application.Common.Mappings;
 
 public static class ApplicationServiceCollectionExtensions
 {

@@ -1,13 +1,13 @@
 using System.Text.Json;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Domain.Entities;
 using MediatR;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.Register;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.Register;
 
 /// <summary>
 /// Self-service registration. Creates the account in <c>Pending</c> and emails a

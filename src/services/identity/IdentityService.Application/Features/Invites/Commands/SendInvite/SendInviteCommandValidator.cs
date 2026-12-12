@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Domain.Enums;
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Invites.Commands.SendInvite;
+namespace Flowgent.IdentityService.Application.Features.Invites.Commands.SendInvite;
 
 public sealed class SendInviteCommandValidator : AbstractValidator<SendInviteCommand>
 {

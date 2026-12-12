@@ -1,9 +1,9 @@
-using BitirmeProject.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.Abstractions;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.SprintService.Api.Events.Handlers;
+namespace Flowgent.SprintService.Api.Events.Handlers;
 
 public sealed class IssueStatusChangedEventHandler : IEventHandler<IssueStatusChangedEvent>
 {

@@ -1,10 +1,10 @@
 ﻿using AutoMapper;
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.AddIssue;
-using BitirmeProject.SprintService.Application.ReadModels;
-using BitirmeProject.SprintService.Domain.Entities;
-using BitirmeProject.SprintService.Domain.Enums;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.AddIssue;
+using Flowgent.SprintService.Application.ReadModels;
+using Flowgent.SprintService.Domain.Entities;
+using Flowgent.SprintService.Domain.Enums;
 using FluentAssertions;
 using NSubstitute;
 using Shared.Abstractions.Exceptions;
@@ -83,7 +83,7 @@ public sealed class AddIssueCommandHandlerTests
         sprintRepository.GetByIdAsync(Arg.Any<Guid>(), Arg.Any<CancellationToken>()).Returns(sprint);
         issueRepository.GetByIssueIdAsync(Arg.Any<Guid>(), Arg.Any<CancellationToken>()).Returns((SprintIssue?)null);
         issueServiceClient.GetIssueAsync(Arg.Any<Guid>(), Arg.Any<string?>(), Arg.Any<CancellationToken>())
-            .Returns((BitirmeProject.SprintService.Application.DTOs.IssueMetadataDto?)null);
+            .Returns((Flowgent.SprintService.Application.DTOs.IssueMetadataDto?)null);
 
         var handler = new AddIssueCommandHandler(sprintRepository, issueRepository, issueServiceClient, unitOfWork, outboxRepository, mapper);
         var command = new AddIssueCommand(sprint.Id, Guid.NewGuid(), Guid.NewGuid(), null);

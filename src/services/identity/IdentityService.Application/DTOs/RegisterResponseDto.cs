@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Application.DTOs;
+namespace Flowgent.IdentityService.Application.DTOs;
 
 /// <summary>
 /// Result of a self-service registration.

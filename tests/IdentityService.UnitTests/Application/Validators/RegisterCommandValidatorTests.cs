@@ -1,4 +1,4 @@
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Register;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Register;
 using FluentAssertions;
 
 namespace IdentityService.UnitTests.Application.Validators;

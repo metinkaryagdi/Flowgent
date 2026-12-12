@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.StorageService.Api.Middleware;
+namespace Flowgent.StorageService.Api.Middleware;
 
 public sealed class ExceptionHandlingMiddleware
 {

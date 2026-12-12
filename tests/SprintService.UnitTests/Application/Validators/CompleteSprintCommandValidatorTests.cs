@@ -1,5 +1,5 @@
-using BitirmeProject.SprintService.Domain.Enums;
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.CompleteSprint;
+using Flowgent.SprintService.Domain.Enums;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.CompleteSprint;
 using FluentAssertions;
 
 namespace SprintService.UnitTests.Application.Validators;

@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Organizations.Queries.GetOrganizationMembers;
+namespace Flowgent.IdentityService.Application.Features.Organizations.Queries.GetOrganizationMembers;
 
 public sealed record GetOrganizationMembersQuery(
     Guid OrganizationId,

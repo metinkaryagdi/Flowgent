@@ -1,20 +1,20 @@
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Application.DTOs;
-using BitirmeProject.AiService.Application.Features.Chat.Commands.SendMessage;
-using BitirmeProject.AiService.Application.Features.Issues.Commands.EnrichIssue;
-using BitirmeProject.AiService.Application.Features.Issues.Queries.DetectDuplicate;
-using BitirmeProject.AiService.Application.Features.Plans.Commands.GeneratePlan;
-using BitirmeProject.AiService.Application.Features.Projects.Commands.ScaffoldProject;
-using BitirmeProject.AiService.Application.Features.Sprints.Commands.GenerateRetrospective;
-using BitirmeProject.AiService.Application.Features.Sprints.Commands.SuggestBalance;
-using BitirmeProject.AiService.Application.Features.Sprints.Queries.AssessRisk;
-using BitirmeProject.AiService.Application.Tools;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.DTOs;
+using Flowgent.AiService.Application.Features.Chat.Commands.SendMessage;
+using Flowgent.AiService.Application.Features.Issues.Commands.EnrichIssue;
+using Flowgent.AiService.Application.Features.Issues.Queries.DetectDuplicate;
+using Flowgent.AiService.Application.Features.Plans.Commands.GeneratePlan;
+using Flowgent.AiService.Application.Features.Projects.Commands.ScaffoldProject;
+using Flowgent.AiService.Application.Features.Sprints.Commands.GenerateRetrospective;
+using Flowgent.AiService.Application.Features.Sprints.Commands.SuggestBalance;
+using Flowgent.AiService.Application.Features.Sprints.Queries.AssessRisk;
+using Flowgent.AiService.Application.Tools;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.AiService.Api.Controllers;
+namespace Flowgent.AiService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/ai")]

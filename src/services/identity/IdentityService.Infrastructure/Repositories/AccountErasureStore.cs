@@ -1,8 +1,8 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Infrastructure.Persistence;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.IdentityService.Infrastructure.Repositories;
+namespace Flowgent.IdentityService.Infrastructure.Repositories;
 
 public sealed class AccountErasureStore : IAccountErasureStore
 {

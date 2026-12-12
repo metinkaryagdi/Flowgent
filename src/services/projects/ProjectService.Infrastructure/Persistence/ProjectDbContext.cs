@@ -1,10 +1,10 @@
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Domain.Entities;
-using BitirmeProject.ProjectService.Domain.Enums;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Domain.Enums;
 using Microsoft.EntityFrameworkCore;
 using Shared.Abstractions.Messaging;
 
-namespace BitirmeProject.ProjectService.Infrastructure.Persistence;
+namespace Flowgent.ProjectService.Infrastructure.Persistence;
 
 public sealed class ProjectDbContext : DbContext, IUnitOfWork
 {

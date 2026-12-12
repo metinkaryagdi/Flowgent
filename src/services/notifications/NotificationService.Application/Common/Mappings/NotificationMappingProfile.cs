@@ -1,8 +1,8 @@
 using AutoMapper;
-using BitirmeProject.NotificationService.Application.DTOs;
-using BitirmeProject.NotificationService.Domain.Entities;
+using Flowgent.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Domain.Entities;
 
-namespace BitirmeProject.NotificationService.Application.Common.Mappings;
+namespace Flowgent.NotificationService.Application.Common.Mappings;
 
 public sealed class NotificationMappingProfile : Profile
 {

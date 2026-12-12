@@ -1,7 +1,7 @@
-using BitirmeProject.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.AddIssue;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.AddIssue;
 
 public sealed record AddIssueCommand(
     Guid SprintId,

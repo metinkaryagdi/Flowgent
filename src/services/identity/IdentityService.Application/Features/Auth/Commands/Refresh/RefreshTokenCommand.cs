@@ -1,6 +1,6 @@
-﻿using BitirmeProject.IdentityService.Application.DTOs;
+﻿using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.Refresh;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.Refresh;
 
 public sealed record RefreshTokenCommand(string RefreshToken, Guid? OrganizationId = null) : IRequest<AuthResponseDto>;

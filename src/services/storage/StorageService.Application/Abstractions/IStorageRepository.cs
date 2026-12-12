@@ -1,6 +1,6 @@
-using BitirmeProject.StorageService.Domain.Entities;
+using Flowgent.StorageService.Domain.Entities;
 
-namespace BitirmeProject.StorageService.Application.Abstractions;
+namespace Flowgent.StorageService.Application.Abstractions;
 
 public interface IStorageRepository
 {

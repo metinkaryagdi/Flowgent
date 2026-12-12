@@ -1,10 +1,10 @@
 using AutoMapper;
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
-using BitirmeProject.SprintService.Domain.Entities;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
+using Flowgent.SprintService.Domain.Entities;
 using MediatR;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.CreateSprint;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.CreateSprint;
 
 public sealed class CreateSprintCommandHandler : IRequestHandler<CreateSprintCommand, SprintDto>
 {

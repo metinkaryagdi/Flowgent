@@ -1,6 +1,6 @@
-using BitirmeProject.StorageService.Application.DTOs;
+using Flowgent.StorageService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.StorageService.Application.Features.Files.Commands.FinalizeFile;
+namespace Flowgent.StorageService.Application.Features.Files.Commands.FinalizeFile;
 
 public sealed record FinalizeFileCommand(Guid FileId) : IRequest<StoredFileDto>;

@@ -1,7 +1,7 @@
-using BitirmeProject.IssueService.Domain.Entities;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Domain.Entities;
+using Flowgent.IssueService.Domain.Enums;
 
-namespace BitirmeProject.IssueService.Application.ReadModels;
+namespace Flowgent.IssueService.Application.ReadModels;
 
 // Read-side projection of an Issue used for board/list queries.
 // This is NOT a domain entity. Maintained by command handlers and event handlers.

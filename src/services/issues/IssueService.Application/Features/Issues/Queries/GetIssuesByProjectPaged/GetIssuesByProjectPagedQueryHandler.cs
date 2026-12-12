@@ -1,11 +1,11 @@
 using System.Text.Json;
 using AutoMapper;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
 using MediatR;
 using Microsoft.Extensions.Caching.Distributed;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssuesByProjectPaged;
+namespace Flowgent.IssueService.Application.Features.Issues.Queries.GetIssuesByProjectPaged;
 
 public sealed class GetIssuesByProjectPagedQueryHandler : IRequestHandler<GetIssuesByProjectPagedQuery, PagedResult<IssueBoardItemDto>>
 {

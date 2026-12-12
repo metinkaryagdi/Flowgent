@@ -1,4 +1,4 @@
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
 using FluentAssertions;
 
 namespace NotificationService.UnitTests.Application.Validators;

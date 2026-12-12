@@ -1,13 +1,13 @@
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Infrastructure.Clients;
-using BitirmeProject.AiService.Infrastructure.Options;
-using BitirmeProject.AiService.Infrastructure.Persistence;
-using BitirmeProject.AiService.Infrastructure.Repositories;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Infrastructure.Clients;
+using Flowgent.AiService.Infrastructure.Options;
+using Flowgent.AiService.Infrastructure.Persistence;
+using Flowgent.AiService.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace BitirmeProject.AiService.Infrastructure.DependencyInjection;
+namespace Flowgent.AiService.Infrastructure.DependencyInjection;
 
 public static class InfrastructureServiceCollectionExtensions
 {

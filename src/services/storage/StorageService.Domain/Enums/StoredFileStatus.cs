@@ -1,4 +1,4 @@
-namespace BitirmeProject.StorageService.Domain.Enums;
+namespace Flowgent.StorageService.Domain.Enums;
 
 public enum StoredFileStatus
 {

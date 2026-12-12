@@ -1,16 +1,16 @@
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Application.DTOs;
-using BitirmeProject.StorageService.Application.Features.Files.Commands.DeleteFile;
-using BitirmeProject.StorageService.Application.Features.Files.Commands.FinalizeFile;
-using BitirmeProject.StorageService.Application.Features.Files.Commands.UploadFile;
-using BitirmeProject.StorageService.Application.Features.Files.Queries.GetFileById;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.DTOs;
+using Flowgent.StorageService.Application.Features.Files.Commands.DeleteFile;
+using Flowgent.StorageService.Application.Features.Files.Commands.FinalizeFile;
+using Flowgent.StorageService.Application.Features.Files.Commands.UploadFile;
+using Flowgent.StorageService.Application.Features.Files.Queries.GetFileById;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Shared.Abstractions.Exceptions;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.StorageService.Api.Controllers;
+namespace Flowgent.StorageService.Api.Controllers;
 
 /// <summary>
 /// Manages file uploads, finalization, metadata retrieval, and deletion.

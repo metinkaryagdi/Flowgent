@@ -1,9 +1,9 @@
 using System.Text;
 using System.Text.Json;
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Application.Features.Sprints.Commands.GenerateRetrospective;
-using BitirmeProject.AiService.Domain.Entities;
-using BitirmeProject.AiService.Infrastructure.Persistence;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.Features.Sprints.Commands.GenerateRetrospective;
+using Flowgent.AiService.Domain.Entities;
+using Flowgent.AiService.Infrastructure.Persistence;
 using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -15,7 +15,7 @@ using RabbitMQ.Client.Events;
 using Shared.Common.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.AiService.Api.Events;
+namespace Flowgent.AiService.Api.Events;
 
 public sealed class SprintEventsConsumer : BackgroundService
 {

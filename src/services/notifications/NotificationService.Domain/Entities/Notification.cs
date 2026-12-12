@@ -1,7 +1,7 @@
 using Shared.Abstractions.Domain;
-using BitirmeProject.NotificationService.Domain.Enums;
+using Flowgent.NotificationService.Domain.Enums;
 
-namespace BitirmeProject.NotificationService.Domain.Entities;
+namespace Flowgent.NotificationService.Domain.Entities;
 
 public sealed class Notification : AggregateRoot<Guid>
 {

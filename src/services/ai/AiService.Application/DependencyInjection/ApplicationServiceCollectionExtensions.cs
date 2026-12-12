@@ -1,9 +1,9 @@
 using System.Reflection;
-using BitirmeProject.AiService.Application.Tools;
-using BitirmeProject.AiService.Application.Tools.Impl;
+using Flowgent.AiService.Application.Tools;
+using Flowgent.AiService.Application.Tools.Impl;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace BitirmeProject.AiService.Application.DependencyInjection;
+namespace Flowgent.AiService.Application.DependencyInjection;
 
 public static class ApplicationServiceCollectionExtensions
 {

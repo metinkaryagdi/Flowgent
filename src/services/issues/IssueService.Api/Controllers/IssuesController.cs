@@ -1,29 +1,29 @@
 using System.Security.Claims;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.AddComment;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.AssignIssue;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.AttachFile;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.ChangeIssueStatus;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.CreateIssue;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.DeleteIssue;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.UpdateIssue;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueAttachments;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueById;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueComments;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueHistory;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssuesByAssignee;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssuesByProject;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssuesByProjectPaged;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssuesBySprint;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueWorkflowConfig;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.Features.Issues.Commands.AddComment;
+using Flowgent.IssueService.Application.Features.Issues.Commands.AssignIssue;
+using Flowgent.IssueService.Application.Features.Issues.Commands.AttachFile;
+using Flowgent.IssueService.Application.Features.Issues.Commands.ChangeIssueStatus;
+using Flowgent.IssueService.Application.Features.Issues.Commands.CreateIssue;
+using Flowgent.IssueService.Application.Features.Issues.Commands.DeleteIssue;
+using Flowgent.IssueService.Application.Features.Issues.Commands.UpdateIssue;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueAttachments;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueById;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueComments;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueHistory;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssuesByAssignee;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssuesByProject;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssuesByProjectPaged;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssuesBySprint;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueWorkflowConfig;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Shared.Abstractions.Exceptions;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.IssueService.Api.Controllers;
+namespace Flowgent.IssueService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/issues")]
@@ -297,7 +297,7 @@ public sealed class IssuesController : ControllerBase
     // token bypass the gateway and read another organization's data.
     private Guid? ResolveCallerOrgId() => User.TryGetOrganizationId();
 
-    private async Task<(BitirmeProject.IssueService.Domain.Entities.Issue? Issue, ActionResult? Error)> AuthorizeIssueScopeAsync(Guid issueId)
+    private async Task<(Flowgent.IssueService.Domain.Entities.Issue? Issue, ActionResult? Error)> AuthorizeIssueScopeAsync(Guid issueId)
     {
         var cancellationToken = HttpContext?.RequestAborted ?? CancellationToken.None;
         var issue = await _issueRepository.GetByIdAsync(issueId, cancellationToken);
@@ -314,7 +314,7 @@ public sealed class IssuesController : ControllerBase
         return (issue, null);
     }
 
-    private async Task<(BitirmeProject.IssueService.Domain.Entities.Issue? Issue, ActionResult? Error)> AuthorizeIssueMutationAsync(Guid issueId)
+    private async Task<(Flowgent.IssueService.Domain.Entities.Issue? Issue, ActionResult? Error)> AuthorizeIssueMutationAsync(Guid issueId)
     {
         var (issue, error) = await AuthorizeIssueScopeAsync(issueId);
         if (error is not null || issue is null)

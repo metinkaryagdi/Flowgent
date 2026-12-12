@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.AttachFile;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.AttachFile;
 
 public sealed class AttachFileCommandValidator : AbstractValidator<AttachFileCommand>
 {

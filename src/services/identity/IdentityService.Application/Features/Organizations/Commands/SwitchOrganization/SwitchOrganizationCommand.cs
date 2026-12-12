@@ -1,6 +1,6 @@
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Organizations.Commands.SwitchOrganization;
+namespace Flowgent.IdentityService.Application.Features.Organizations.Commands.SwitchOrganization;
 
 public sealed record SwitchOrganizationCommand(Guid UserId, Guid OrganizationId) : IRequest<SwitchOrganizationResult>;
 

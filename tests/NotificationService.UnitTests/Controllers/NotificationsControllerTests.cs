@@ -1,9 +1,9 @@
 using System.Security.Claims;
-using BitirmeProject.NotificationService.Api.Controllers;
-using BitirmeProject.NotificationService.Application.DTOs;
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
-using BitirmeProject.NotificationService.Application.Features.Notifications.Queries.GetByUser;
+using Flowgent.NotificationService.Api.Controllers;
+using Flowgent.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
+using Flowgent.NotificationService.Application.Features.Notifications.Queries.GetByUser;
 using FluentAssertions;
 using MediatR;
 using Microsoft.AspNetCore.Http;

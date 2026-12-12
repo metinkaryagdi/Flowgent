@@ -1,17 +1,17 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
-using BitirmeProject.IdentityService.Infrastructure.Persistence;
-using BitirmeProject.IdentityService.Infrastructure.Repositories;
-using BitirmeProject.IdentityService.Infrastructure.Services;
-using BitirmeProject.IdentityService.Application.Options;
-using BitirmeProject.IdentityService.Infrastructure.Security;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
+using Flowgent.IdentityService.Infrastructure.Persistence;
+using Flowgent.IdentityService.Infrastructure.Repositories;
+using Flowgent.IdentityService.Infrastructure.Services;
+using Flowgent.IdentityService.Application.Options;
+using Flowgent.IdentityService.Infrastructure.Security;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Shared.Abstractions.Messaging;
 
-namespace BitirmeProject.IdentityService.Infrastructure.DependencyInjection;
+namespace Flowgent.IdentityService.Infrastructure.DependencyInjection;
 
 public static class ServiceCollectionExtensions
 {

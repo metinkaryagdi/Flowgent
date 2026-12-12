@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Logging;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.NotificationService.Api.Hubs;
+namespace Flowgent.NotificationService.Api.Hubs;
 
 [Authorize]
 public sealed class NotificationsHub : Hub

@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Common;
+namespace Flowgent.IdentityService.Application.Common;
 
 /// <summary>
 /// Shared password policy for every path that sets a password (registration,

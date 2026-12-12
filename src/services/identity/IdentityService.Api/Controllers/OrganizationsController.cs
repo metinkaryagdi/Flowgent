@@ -1,23 +1,23 @@
 using System.Security.Claims;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Features.Organizations.Commands.ChangeMemberRole;
-using BitirmeProject.IdentityService.Application.Features.Organizations.Commands.CreateOrganization;
-using BitirmeProject.IdentityService.Application.Features.Organizations.Commands.RemoveMember;
-using BitirmeProject.IdentityService.Application.Features.Organizations.Commands.SwitchOrganization;
-using BitirmeProject.IdentityService.Application.Features.Organizations.Queries.GetMyOrganization;
-using BitirmeProject.IdentityService.Application.Features.Organizations.Queries.GetMyOrganizations;
-using BitirmeProject.IdentityService.Application.Features.Organizations.Queries.GetOrganizationMembers;
-using BitirmeProject.IdentityService.Application.Options;
-using BitirmeProject.IdentityService.Domain.Entities;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Features.Organizations.Commands.ChangeMemberRole;
+using Flowgent.IdentityService.Application.Features.Organizations.Commands.CreateOrganization;
+using Flowgent.IdentityService.Application.Features.Organizations.Commands.RemoveMember;
+using Flowgent.IdentityService.Application.Features.Organizations.Commands.SwitchOrganization;
+using Flowgent.IdentityService.Application.Features.Organizations.Queries.GetMyOrganization;
+using Flowgent.IdentityService.Application.Features.Organizations.Queries.GetMyOrganizations;
+using Flowgent.IdentityService.Application.Features.Organizations.Queries.GetOrganizationMembers;
+using Flowgent.IdentityService.Application.Options;
+using Flowgent.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Enums;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.IdentityService.Api.Controllers;
+namespace Flowgent.IdentityService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/identity/organizations")]

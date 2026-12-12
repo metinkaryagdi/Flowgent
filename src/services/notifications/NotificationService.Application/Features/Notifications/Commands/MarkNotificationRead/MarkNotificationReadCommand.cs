@@ -1,6 +1,6 @@
-using BitirmeProject.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
+namespace Flowgent.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
 
 public sealed record MarkNotificationReadCommand(Guid NotificationId, Guid UserId) : IRequest<NotificationDto>;

@@ -1,7 +1,7 @@
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.AssignIssue;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.AssignIssue;
 
 public sealed record AssignIssueCommand(
     Guid IssueId,

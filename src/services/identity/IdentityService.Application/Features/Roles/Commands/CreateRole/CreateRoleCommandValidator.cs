@@ -1,6 +1,6 @@
 ﻿using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Roles.Commands.CreateRole;
+namespace Flowgent.IdentityService.Application.Features.Roles.Commands.CreateRole;
 
 public sealed class CreateRoleCommandValidator
     : AbstractValidator<CreateRoleCommand>

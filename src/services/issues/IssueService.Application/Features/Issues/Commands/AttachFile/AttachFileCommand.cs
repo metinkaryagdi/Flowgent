@@ -1,7 +1,7 @@
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.AttachFile;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.AttachFile;
 
 // FileName, ContentType, SizeBytes are fetched server-side from StorageService.
 // UploadedByUserId must come from Claims in the controller, never from the request body.

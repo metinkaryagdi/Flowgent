@@ -1,13 +1,13 @@
 using System.Text.RegularExpressions;
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Application.Common;
-using BitirmeProject.AiService.Application.DTOs;
-using BitirmeProject.AiService.Domain.Entities;
-using BitirmeProject.AiService.Domain.Enums;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.Common;
+using Flowgent.AiService.Application.DTOs;
+using Flowgent.AiService.Domain.Entities;
+using Flowgent.AiService.Domain.Enums;
 using MediatR;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.AiService.Application.Features.Projects.Commands.ScaffoldProject;
+namespace Flowgent.AiService.Application.Features.Projects.Commands.ScaffoldProject;
 
 public sealed class ScaffoldProjectCommandHandler : IRequestHandler<ScaffoldProjectCommand, ProjectScaffoldDraftDto>
 {

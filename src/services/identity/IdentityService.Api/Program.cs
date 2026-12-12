@@ -3,9 +3,9 @@ using System.Text;
 using System.Text.Json.Serialization;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Infrastructure.DependencyInjection;
-using BitirmeProject.IdentityService.Infrastructure.Persistence;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Infrastructure.DependencyInjection;
+using Flowgent.IdentityService.Infrastructure.Persistence;
 
 using Microsoft.EntityFrameworkCore;
 using Serilog;
@@ -33,8 +33,8 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
             ?? throw new InvalidOperationException("Jwt:Secret configuration is required (set Jwt__Secret env var).");
         if (builder.Environment.IsProduction() && secret.Contains("YourSuperSecret"))
             throw new InvalidOperationException("Jwt:Secret is set to the insecure default. Generate a strong 32+ char secret and set Jwt__Secret env var.");
-        var issuer = builder.Configuration["Jwt:Issuer"] ?? "BitirmeProject.IdentityService";
-        var audience = builder.Configuration["Jwt:Audience"] ?? "BitirmeProject.Clients";
+        var issuer = builder.Configuration["Jwt:Issuer"] ?? "Flowgent.IdentityService";
+        var audience = builder.Configuration["Jwt:Audience"] ?? "Flowgent.Clients";
 
         options.TokenValidationParameters = new TokenValidationParameters
         {
@@ -123,11 +123,11 @@ using (var scope = app.Services.CreateScope())
 
     await IdentityRoleSeeder.SeedAsync(db);
 
-    var passwordHasher = scope.ServiceProvider.GetRequiredService<BitirmeProject.IdentityService.Application.Abstractions.IPasswordHasher>();
+    var passwordHasher = scope.ServiceProvider.GetRequiredService<Flowgent.IdentityService.Application.Abstractions.IPasswordHasher>();
     await AdminUserSeeder.SeedAsync(db, passwordHasher, app.Configuration);
 }
 
-app.UseMiddleware<BitirmeProject.IdentityService.Api.Middleware.ExceptionHandlingMiddleware>();
+app.UseMiddleware<Flowgent.IdentityService.Api.Middleware.ExceptionHandlingMiddleware>();
 app.UseRouting();
 app.UseCorrelationId();
 app.UseAuthentication();

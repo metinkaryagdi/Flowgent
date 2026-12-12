@@ -1,12 +1,12 @@
-﻿using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Domain.Common;
-using BitirmeProject.IdentityService.Domain.Entities;
+﻿using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Domain.Common;
+using Flowgent.IdentityService.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Storage;
 using Shared.Abstractions.Messaging;
 using System.Linq.Expressions;
 
-namespace BitirmeProject.IdentityService.Infrastructure.Persistence;
+namespace Flowgent.IdentityService.Infrastructure.Persistence;
 
 public class IdentityDbContext : DbContext, IUnitOfWork
 {

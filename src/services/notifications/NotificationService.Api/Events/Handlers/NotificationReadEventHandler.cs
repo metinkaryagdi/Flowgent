@@ -1,10 +1,10 @@
-using BitirmeProject.NotificationService.Api.Hubs;
+using Flowgent.NotificationService.Api.Hubs;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.NotificationService.Api.Events.Handlers;
+namespace Flowgent.NotificationService.Api.Events.Handlers;
 
 /// <summary>
 /// Pushes "this notification is now read" to the user's other open tabs.

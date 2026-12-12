@@ -1,10 +1,10 @@
 using System.Text;
-using BitirmeProject.SprintService.Api.Events;
-using BitirmeProject.SprintService.Api.Events.Handlers;
-using BitirmeProject.SprintService.Api.Middleware;
-using BitirmeProject.SprintService.Application.DependencyInjection;
-using BitirmeProject.SprintService.Infrastructure.DependencyInjection;
-using BitirmeProject.SprintService.Infrastructure.Persistence;
+using Flowgent.SprintService.Api.Events;
+using Flowgent.SprintService.Api.Events.Handlers;
+using Flowgent.SprintService.Api.Middleware;
+using Flowgent.SprintService.Application.DependencyInjection;
+using Flowgent.SprintService.Infrastructure.DependencyInjection;
+using Flowgent.SprintService.Infrastructure.Persistence;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
@@ -37,8 +37,8 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
             ?? throw new InvalidOperationException("Jwt:Secret configuration is required (set Jwt__Secret env var).");
         if (builder.Environment.IsProduction() && secret.Contains("YourSuperSecret"))
             throw new InvalidOperationException("Jwt:Secret is set to the insecure default. Generate a strong 32+ char secret and set Jwt__Secret env var.");
-        var issuer = builder.Configuration["Jwt:Issuer"] ?? "BitirmeProject.IdentityService";
-        var audience = builder.Configuration["Jwt:Audience"] ?? "BitirmeProject.Clients";
+        var issuer = builder.Configuration["Jwt:Issuer"] ?? "Flowgent.IdentityService";
+        var audience = builder.Configuration["Jwt:Audience"] ?? "Flowgent.Clients";
 
         options.TokenValidationParameters = new TokenValidationParameters
         {

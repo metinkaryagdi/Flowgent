@@ -1,13 +1,13 @@
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Infrastructure.FileSystem;
-using BitirmeProject.StorageService.Infrastructure.Persistence;
-using BitirmeProject.StorageService.Infrastructure.Repositories;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Infrastructure.FileSystem;
+using Flowgent.StorageService.Infrastructure.Persistence;
+using Flowgent.StorageService.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace BitirmeProject.StorageService.Infrastructure.DependencyInjection;
+namespace Flowgent.StorageService.Infrastructure.DependencyInjection;
 
 public static class ServiceCollectionExtensions
 {
