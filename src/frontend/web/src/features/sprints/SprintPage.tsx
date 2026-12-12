@@ -137,7 +137,7 @@ export default function SprintPage() {
 
     const backlogIssues = backlog.items;
 
-    // â”€â”€ Sprint actions â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+    // ── Sprint actions ────────────
     const handleStartSprint = async (id: string) => {
         try {
             await sprintsApi.start(id);
@@ -230,7 +230,7 @@ export default function SprintPage() {
 
     return (
         <div className={styles.sprintPage}>
-            {/* â”€â”€ Header â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
+            {/* ── Header ─────────────── */}
             <div className={styles.header}>
                 <div className={styles.headerLeft}>
                     <button className={styles.backBtn} onClick={() => navigate(`/projects/${projectId}/board`)}>←</button>
@@ -241,7 +241,7 @@ export default function SprintPage() {
                 </button>
             </div>
 
-            {/* â”€â”€ Active Sprint â”€â”€â”€â”€â”€â”€â”€â”€ */}
+            {/* ── Active Sprint ──────── */}
             {activeSprint && (
                 <div className={styles.activeSprint}>
                     <div className={styles.activeSprintHeader}>
@@ -349,7 +349,7 @@ export default function SprintPage() {
                 </div>
             )}
 
-            {/* â”€â”€ Planned Sprints â”€â”€â”€â”€â”€â”€ */}
+            {/* ── Planned Sprints ────── */}
             {plannedSprints.length > 0 && (
                 <>
                     <h3 className={styles.sectionTitle}>Planlanan Sprint'ler</h3>
@@ -358,7 +358,7 @@ export default function SprintPage() {
                             <div key={sprint.id} className={styles.sprintCard}>
                                 <div className={styles.sprintCardInfo}>
                                     <h3>{sprint.name}</h3>
-                                    <p>{formatDate(sprint.startDate)} â€” {formatDate(sprint.endDate)}</p>
+                                    <p>{formatDate(sprint.startDate)} — {formatDate(sprint.endDate)}</p>
                                 </div>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                                     <span className={`${styles.statusBadge} ${styles.statusPlanned}`}>Planlandı</span>
@@ -402,7 +402,7 @@ export default function SprintPage() {
                 </>
             )}
 
-            {/* â”€â”€ Completed Sprints â”€â”€â”€â”€ */}
+            {/* ── Completed Sprints ──── */}
             {completedSprints.length > 0 && (
                 <>
                     <h3 className={styles.sectionTitle}>Tamamlanan Sprint'ler</h3>
@@ -422,7 +422,7 @@ export default function SprintPage() {
                 </>
             )}
 
-            {/* â”€â”€ Backlog â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
+            {/* ── Backlog ────────────── */}
             <div className={styles.backlogSection}>
                 <h3 className={styles.sectionTitle}>Backlog ({backlog.total || backlogIssues.length})</h3>
                 {backlogIssues.length === 0 && !backlog.loading ? (
@@ -484,7 +484,7 @@ export default function SprintPage() {
                 )}
             </div>
 
-            {/* â”€â”€ Create Modal â”€â”€â”€â”€â”€â”€â”€â”€ */}
+            {/* ── Create Modal ──────── */}
             {showCreateModal && (
                 <CreateSprintModal
                     onSubmit={handleCreateSprint}
@@ -496,9 +496,9 @@ export default function SprintPage() {
     );
 }
 
-// â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+// ═════════════════════════════════════
 // Create Sprint Modal
-// â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+// ═════════════════════════════════════
 function CreateSprintModal({
     onSubmit,
     onClose,
