@@ -30,7 +30,11 @@ RUN npm run build
 # than plain `alpine` so a base-image bump is a visible commit, not a silent one.
 FROM nginx:1.29-alpine AS final
 
-RUN addgroup -S appgroup && adduser -S appuser -G appgroup \
+# Pull Alpine security fixes that landed after the base image was published
+# (e.g. brotli-libs 1.2.0-r0 -> 1.2.1-r0 for CVE-2026-111497), so a fixable
+# CRITICAL in an OS package does not fail the Trivy gate until upstream rebuilds.
+RUN apk upgrade --no-cache \
+    && addgroup -S appgroup && adduser -S appuser -G appgroup \
     && rm -rf /usr/share/nginx/html/* \
     && chown -R appuser:appgroup /var/cache/nginx /var/log/nginx
 
