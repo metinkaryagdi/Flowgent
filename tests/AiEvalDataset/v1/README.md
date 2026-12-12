@@ -45,7 +45,7 @@ Her satır tek bir JSON object. Alan şeması:
 3. **Field accuracy:** `must_contain` hit oranı × `must_not_contain` miss oranı
 4. **Latency:** p50/p95
 
-Hedefler plan dökümanında (`docs/ai-agent-fine-tuning-plan.md` Faz 3).
+Hedefler plan dökümanında (`docs/archive/ai-agent-fine-tuning-plan.md` Faz 3).
 
 ## Domain dağılımı (v1 starter)
 

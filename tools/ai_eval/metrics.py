@@ -1,6 +1,6 @@
 """Evaluation metrikleri — her eval örneği için 0/1 puan üretir.
 
-Plan: docs/ai-agent-fine-tuning-plan.md Faz 3.
+Plan: docs/archive/ai-agent-fine-tuning-plan.md Faz 3.
 
 Metrikler:
 1. Format compliance — çıktı parse edilebilen JSON mu? (bool)

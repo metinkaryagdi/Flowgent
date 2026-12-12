@@ -303,6 +303,15 @@ cd src/frontend/web && npx playwright test
 
 ---
 
+## Documentation
+
+- [Architecture decision records](docs/adr): why organizations live in the identity service, how roles and route guards are scoped
+- [ER diagrams](docs/erd/er-diagram.md) and the [service event flow](docs/erd/service-event-flow.md)
+- [Data protection](docs/DATA-PROTECTION.md): what personal data is stored, where, and for how long
+- [requests.http](docs/requests.http): example API calls through the gateway
+
+---
+
 ## Roadmap
 
 - [x] **Redis** read cache for the issue board, invalidated with a generation token

@@ -633,13 +633,13 @@ requests
 - [ ] Bicep/Terraform template hazırla (manuel `az` komutları yerine reproducible IaC)
 - [ ] Cost estimation tablosu çıkar (Azure Pricing Calculator export)
 - [ ] [docs/erd/service-event-flow.md](erd/service-event-flow.md) bağımlılık grafiğine göre migration ordering revize et
-- [ ] Mevcut [docs/bugfix-sprint-plan.md](bugfix-sprint-plan.md) ve [memory/todo_production_readiness.md](../memory/todo_production_readiness.md) Azure migration'dan önce tamamlanmalı
+- [ ] Mevcut [docs/archive/bugfix-sprint-plan.md](bugfix-sprint-plan.md) ve [memory/todo_production_readiness.md](../memory/todo_production_readiness.md) Azure migration'dan önce tamamlanmalı
 
 ---
 
 ## İlgili Dokümanlar
 
 - [docs/erd/service-event-flow.md](erd/service-event-flow.md) — Servis bağımlılık grafiği
-- [docs/bugfix-sprint-plan.md](bugfix-sprint-plan.md) — Migration öncesi temizlenecek bug listesi
-- [docs/ARCHITECTURE_BUG_ANALYSIS_2026-04-19.md](ARCHITECTURE_BUG_ANALYSIS_2026-04-19.md) — Mevcut mimari sorunlar
-- [docs/KODTABANI_MIMARI_ANALIZ_RAPORU_2026-03-30.md](KODTABANI_MIMARI_ANALIZ_RAPORU_2026-03-30.md) — Kodbase mimari raporu
+- [docs/archive/bugfix-sprint-plan.md](bugfix-sprint-plan.md) — Migration öncesi temizlenecek bug listesi
+- [docs/archive/ARCHITECTURE_BUG_ANALYSIS_2026-04-19.md](ARCHITECTURE_BUG_ANALYSIS_2026-04-19.md) — Mevcut mimari sorunlar
+- [docs/archive/KODTABANI_MIMARI_ANALIZ_RAPORU_2026-03-30.md](KODTABANI_MIMARI_ANALIZ_RAPORU_2026-03-30.md) — Kodbase mimari raporu

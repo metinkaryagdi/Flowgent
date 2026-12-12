@@ -168,7 +168,7 @@ System prompt agent için: tool catalog + sadece JSON döndürme zorunluluğu + 
 
 ## Faz 6 — Savunma Raporu Şablonu
 
-[`docs/ai-finetune-eval-v1.md`](./ai-finetune-eval-v1.md) hazır. İçerik:
+[`docs/archive/ai-finetune-eval-v1.md`](./ai-finetune-eval-v1.md) hazır. İçerik:
 - Karşılaştırma tablosu (base vs fine-tuned, 3 feature × metrik)
 - Hedefler (Format ≥%95, Schema ≥%90, Field ≥%80, Latency p95 ≤+%20)
 - Manuel kalite skoru (blind A/B) prosedürü

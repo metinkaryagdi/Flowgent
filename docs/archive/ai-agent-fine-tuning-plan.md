@@ -105,7 +105,7 @@ Mevcut `gemma3:4b` (Ollama, yerel) modelini, **BitirmeProject domain'ine** (Issu
   - Field accuracy (`must_contain` / `must_not_contain` eşleşme oranı) — hedef ≥%80
   - Latency (p50/p95) — base'e göre ≤%20 yavaşlama kabul edilebilir
 - [ ] **Manuel kalite skoru:** Sen + 1 ekip arkadaşı (veya danışman) blind A/B (hangi cevap base hangi fine-tuned bilmeden) 1-5 arası puanla. Hedef: fine-tuned ortalaması base + 0.7.
-- [ ] **Bitirme savunması için kritik:** Bu raporu (`docs/ai-finetune-eval-v1.md`) commit et — savunmada "fine-tune'un ölçülebilir faydası şu" diye gösterilecek.
+- [ ] **Bitirme savunması için kritik:** Bu raporu (`docs/archive/ai-finetune-eval-v1.md`) commit et — savunmada "fine-tune'un ölçülebilir faydası şu" diye gösterilecek.
 - [ ] Karar matrisi: tüm otomatik metrikler base'i geçtiyse → faz 4'e geç. Geçmediyse → veri kalitesini iyileştir, hyperparameter tarat (Colab session quota'sı dikkate al — 3-4 deneme ile sınırlı).
 
 ### Faz 4 — Deploy (3-5 gün)
@@ -140,7 +140,7 @@ Mevcut `gemma3:4b` (Ollama, yerel) modelini, **BitirmeProject domain'ine** (Issu
 
 ### Faz 6 — Sürdürülebilirlik (bitirme sonrası opsiyonel)
 **Bitirme savunması için zorunlu:**
-- [ ] Eval raporunu commit et: `docs/ai-finetune-eval-v1.md` (Faz 3 çıktısı).
+- [ ] Eval raporunu commit et: `docs/archive/ai-finetune-eval-v1.md` (Faz 3 çıktısı).
 - [ ] README/SUNUM güncellemesi: "AI Agent" bölümü, fine-tune metodolojisi, before/after metrik tablosu.
 
 **Bitirme sonrası (opsiyonel, projeyi sürdürürsen):**

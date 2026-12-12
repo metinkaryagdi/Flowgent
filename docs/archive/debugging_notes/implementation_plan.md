@@ -1,6 +1,6 @@
 # Faz 2 — Trust & Security Corrections
 
-Her madde tamamlandığında [task.md](file:///c:/Users/Metin/Desktop/Yaz%C4%B1l%C4%B1m%20dosyalar%C4%B1/Projeler/Bitirme_Proje/BitirmeProject/docs/debugging_notes/task.md)'de `[x]` işaretlenecektir.
+Her madde tamamlandığında [task.md](file:///c:/Users/Metin/Desktop/Yaz%C4%B1l%C4%B1m%20dosyalar%C4%B1/Projeler/Bitirme_Proje/BitirmeProject/docs/archive/debugging_notes/task.md)'de `[x]` işaretlenecektir.
 
 ---
 

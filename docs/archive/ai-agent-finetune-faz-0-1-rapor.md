@@ -38,7 +38,7 @@ madde `[x]` olarak işaretlendi. Kısa özet:
 
 ### 2. Hedef davranış dökümanı
 
-**Oluşturulan dosya:** [`docs/ai-agent-target-behaviors.md`](./ai-agent-target-behaviors.md)
+**Oluşturulan dosya:** [`docs/archive/ai-agent-target-behaviors.md`](./ai-agent-target-behaviors.md)
 
 İçerik:
 - **Ortak kurallar** (yalnızca JSON, markdown fence yok, Türkçe, PII kopyalama yok)
@@ -324,9 +324,9 @@ env var ekleniyor.
 
 | Dosya | Tür | Ne |
 |---|---|---|
-| `docs/ai-agent-target-behaviors.md` | YENİ | 3 özellik için hedef davranış + şema + örnekler |
-| `docs/ai-agent-fine-tuning-plan.md` | GÜNCEL | Faz 0 + Faz 1 tooling kısmı tamamlandı olarak işaretlendi |
-| `docs/ai-agent-finetune-faz-0-1-rapor.md` | YENİ | bu döküman |
+| `docs/archive/ai-agent-target-behaviors.md` | YENİ | 3 özellik için hedef davranış + şema + örnekler |
+| `docs/archive/ai-agent-fine-tuning-plan.md` | GÜNCEL | Faz 0 + Faz 1 tooling kısmı tamamlandı olarak işaretlendi |
+| `docs/archive/ai-agent-finetune-faz-0-1-rapor.md` | YENİ | bu döküman |
 | `tests/AiEvalDataset/v1/README.md` | YENİ | eval dataset formatı |
 | `tests/AiEvalDataset/v1/*.jsonl` | YENİ | 30 starter örnek |
 | `tools/ai_data_collector/README.md` | YENİ | pipeline kullanım rehberi |

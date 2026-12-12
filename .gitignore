@@ -29,7 +29,7 @@ src/frontend/web/.env
 src/frontend/web/errors*.txt
 src/frontend/web/out.txt
 
-# AI fine-tune training data (generated, not committed — ref docs/ai-agent-fine-tuning-plan.md)
+# AI fine-tune training data (generated, not committed — ref docs/archive/ai-agent-fine-tuning-plan.md)
 tools/ai_data_collector/output/
 tools/ai_data_collector/golden/*.jsonl
 tools/ai-finetune/datasets/
@@ -48,3 +48,7 @@ docs/SAVUNMA_HAZIRLIK.md
 
 # Kişisel operasyon notları — asla commitlenmez
 *.local.md
+
+# Python bytecode
+__pycache__/
+*.pyc
