@@ -71,7 +71,8 @@ public sealed class CompleteSprintCommandHandlerTests
         await repository.Received(1).UpdateAsync(sprint, Arg.Any<CancellationToken>());
         await outboxRepository.Received(1).AddAsync(Arg.Is<OutboxMessage>(m =>
             m.EventType == "SprintCompletedEvent" &&
-            !string.IsNullOrWhiteSpace(m.Payload)), Arg.Any<CancellationToken>());
+            m.Payload.Contains($"\"SprintId\":\"{sprint.Id}\"") &&
+            m.Payload.Contains($"\"ProjectId\":\"{sprint.ProjectId}\"")), Arg.Any<CancellationToken>());
         await unitOfWork.Received(1).SaveChangesAsync(Arg.Any<CancellationToken>());
         mapper.Received(1).Map<SprintDto>(sprint);
     }
