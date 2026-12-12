@@ -1,4 +1,4 @@
-namespace BitirmeProject.IssueService.Domain.Enums;
+namespace Flowgent.IssueService.Domain.Enums;
 
 public enum IssuePriority
 {

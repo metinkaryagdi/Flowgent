@@ -1,7 +1,7 @@
 using FluentValidation;
 using MediatR;
 
-namespace BitirmeProject.NotificationService.Application.Common.Behaviors;
+namespace Flowgent.NotificationService.Application.Common.Behaviors;
 
 public sealed class ValidationBehavior<TRequest, TResponse> : IPipelineBehavior<TRequest, TResponse>
     where TRequest : notnull

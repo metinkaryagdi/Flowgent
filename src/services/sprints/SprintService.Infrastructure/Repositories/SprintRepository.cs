@@ -1,10 +1,10 @@
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Domain.Entities;
-using BitirmeProject.SprintService.Domain.Enums;
-using BitirmeProject.SprintService.Infrastructure.Persistence;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Domain.Entities;
+using Flowgent.SprintService.Domain.Enums;
+using Flowgent.SprintService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.SprintService.Infrastructure.Repositories;
+namespace Flowgent.SprintService.Infrastructure.Repositories;
 
 public sealed class SprintRepository : ISprintRepository
 {

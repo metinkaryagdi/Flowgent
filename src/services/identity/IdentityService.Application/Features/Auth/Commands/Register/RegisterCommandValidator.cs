@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.Common;
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.Register;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.Register;
 
 public sealed class RegisterCommandValidator : AbstractValidator<RegisterCommand>
 {

@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.StorageService.Application.Features.Files.Commands.UploadFile;
+namespace Flowgent.StorageService.Application.Features.Files.Commands.UploadFile;
 
 public sealed class UploadFileCommandValidator : AbstractValidator<UploadFileCommand>
 {

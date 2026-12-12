@@ -1,8 +1,8 @@
 using Shared.Abstractions.Domain;
 using Shared.Abstractions.Exceptions;
-using BitirmeProject.SprintService.Domain.Enums;
+using Flowgent.SprintService.Domain.Enums;
 
-namespace BitirmeProject.SprintService.Domain.Entities;
+namespace Flowgent.SprintService.Domain.Entities;
 
 public sealed class Sprint : AggregateRoot<Guid>
 {

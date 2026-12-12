@@ -1,7 +1,7 @@
-using BitirmeProject.AiService.Application.DTOs;
+using Flowgent.AiService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.AiService.Application.Features.Plans.Commands.GeneratePlan;
+namespace Flowgent.AiService.Application.Features.Plans.Commands.GeneratePlan;
 
 public sealed record GeneratePlanCommand(
     Guid ProjectId,

@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Abstractions;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Organizations.Commands.SwitchOrganization;
+namespace Flowgent.IdentityService.Application.Features.Organizations.Commands.SwitchOrganization;
 
 public sealed class SwitchOrganizationCommandHandler
     : IRequestHandler<SwitchOrganizationCommand, SwitchOrganizationResult>

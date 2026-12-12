@@ -1,8 +1,8 @@
-using BitirmeProject.IdentityService.Api.Controllers;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Login;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Register;
-using BitirmeProject.IdentityService.Application.Options;
+using Flowgent.IdentityService.Api.Controllers;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Login;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Register;
+using Flowgent.IdentityService.Application.Options;
 using FluentAssertions;
 using MediatR;
 using Microsoft.AspNetCore.Hosting;

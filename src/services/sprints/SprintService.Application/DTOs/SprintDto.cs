@@ -1,6 +1,6 @@
-using BitirmeProject.SprintService.Domain.Enums;
+using Flowgent.SprintService.Domain.Enums;
 
-namespace BitirmeProject.SprintService.Application.DTOs;
+namespace Flowgent.SprintService.Application.DTOs;
 
 public sealed class SprintDto
 {

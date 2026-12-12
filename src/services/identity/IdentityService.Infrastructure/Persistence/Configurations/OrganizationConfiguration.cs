@@ -1,8 +1,8 @@
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace BitirmeProject.IdentityService.Infrastructure.Persistence.Configurations;
+namespace Flowgent.IdentityService.Infrastructure.Persistence.Configurations;
 
 public class OrganizationConfiguration : IEntityTypeConfiguration<Organization>
 {

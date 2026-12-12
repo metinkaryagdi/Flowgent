@@ -1,13 +1,13 @@
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Infrastructure.Persistence;
-using BitirmeProject.ProjectService.Infrastructure.Repositories;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Infrastructure.Persistence;
+using Flowgent.ProjectService.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Shared.Abstractions.Messaging;
 
-namespace BitirmeProject.ProjectService.Infrastructure.DependencyInjection;
+namespace Flowgent.ProjectService.Infrastructure.DependencyInjection;
 
 public static class ServiceCollectionExtensions
 {

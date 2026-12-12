@@ -1,7 +1,7 @@
-using BitirmeProject.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.Abstractions;
 using Microsoft.Extensions.Configuration;
 
-namespace BitirmeProject.AiService.Infrastructure.Clients;
+namespace Flowgent.AiService.Infrastructure.Clients;
 
 public sealed class ModelSelector : IModelSelector
 {

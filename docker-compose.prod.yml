@@ -40,7 +40,7 @@ services:
       - caddy-data:/data
       - caddy-config:/config
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -111,7 +111,7 @@ services:
     profiles: ["donotstart"]
 
   frontend:
-    image: bitirmeproject-frontend:prod
+    image: flowgent-frontend:prod
     build:
       context: ./src/frontend/web
       dockerfile: Dockerfile

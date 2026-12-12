@@ -1,11 +1,11 @@
 using AutoMapper;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.Common.Mappings;
-using BitirmeProject.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.Common.Mappings;
+using Flowgent.ProjectService.Application.DTOs;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Commands.DeleteProject;
+namespace Flowgent.ProjectService.Application.Features.Projects.Commands.DeleteProject;
 
 public sealed class DeleteProjectCommandHandler : IRequestHandler<DeleteProjectCommand, ProjectDto>
 {

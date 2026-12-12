@@ -1,6 +1,6 @@
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Domain.Enums;
 
-namespace BitirmeProject.IdentityService.Domain.Entities;
+namespace Flowgent.IdentityService.Domain.Entities;
 
 public class OrganizationMember
 {

@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Http;
 
-namespace BitirmeProject.Bff.Api.Handlers;
+namespace Flowgent.Bff.Api.Handlers;
 
 /// <summary>
 /// Forwards org_id and org_role claims from the authenticated user to downstream service calls.

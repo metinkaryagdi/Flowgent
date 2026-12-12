@@ -1,11 +1,11 @@
 using AutoMapper;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Domain.Entities;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Domain.Entities;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.AttachFile;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.AttachFile;
 
 public sealed class AttachFileCommandHandler : IRequestHandler<AttachFileCommand, IssueAttachmentDto>
 {

@@ -1,9 +1,9 @@
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Domain.Entities;
-using BitirmeProject.IssueService.Infrastructure.Persistence;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Domain.Entities;
+using Flowgent.IssueService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.IssueService.Infrastructure.Repositories;
+namespace Flowgent.IssueService.Infrastructure.Repositories;
 
 public sealed class IssueCommentRepository : IIssueCommentRepository
 {

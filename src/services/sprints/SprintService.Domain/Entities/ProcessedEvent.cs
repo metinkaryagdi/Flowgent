@@ -1,4 +1,4 @@
-namespace BitirmeProject.SprintService.Domain.Entities;
+namespace Flowgent.SprintService.Domain.Entities;
 
 public sealed class ProcessedEvent
 {

@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Domain.Enums;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Organizations.Commands.ChangeMemberRole;
+namespace Flowgent.IdentityService.Application.Features.Organizations.Commands.ChangeMemberRole;
 
 public sealed record ChangeMemberRoleCommand(
     Guid OrganizationId,

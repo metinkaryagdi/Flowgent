@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.ProjectService.Api.Middleware;
+namespace Flowgent.ProjectService.Api.Middleware;
 
 public sealed class ExceptionHandlingMiddleware
 {

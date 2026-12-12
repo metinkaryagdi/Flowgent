@@ -1,4 +1,4 @@
-namespace BitirmeProject.SprintService.Domain.Entities;
+namespace Flowgent.SprintService.Domain.Entities;
 
 /// <summary>
 /// Immutable velocity snapshot captured when a sprint is completed.

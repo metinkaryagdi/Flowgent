@@ -1,4 +1,4 @@
-namespace BitirmeProject.SprintService.Application.ReadModels;
+namespace Flowgent.SprintService.Application.ReadModels;
 
 // Read-side projection of an Issue within the Sprint bounded context.
 // This is NOT a domain entity. Maintained by event handlers and command handlers.

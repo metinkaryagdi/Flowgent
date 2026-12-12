@@ -1,7 +1,7 @@
 using System.Text.Json;
-using BitirmeProject.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.Abstractions;
 
-namespace BitirmeProject.AiService.Application.Tools.Impl;
+namespace Flowgent.AiService.Application.Tools.Impl;
 
 public sealed class CreateSprintTool : ITool
 {

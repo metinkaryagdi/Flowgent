@@ -1,10 +1,10 @@
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Domain.Entities;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.ProjectService.Api.Events.Handlers;
+namespace Flowgent.ProjectService.Api.Events.Handlers;
 
 public sealed class IssueCreatedEventHandler : IEventHandler<IssueCreatedEvent>
 {

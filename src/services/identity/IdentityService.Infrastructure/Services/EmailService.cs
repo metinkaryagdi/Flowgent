@@ -1,9 +1,9 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Abstractions;
 using Microsoft.Extensions.Configuration;
 using System.Net;
 using System.Net.Mail;
 
-namespace BitirmeProject.IdentityService.Infrastructure.Services;
+namespace Flowgent.IdentityService.Infrastructure.Services;
 
 public sealed class EmailService : IEmailService
 {
@@ -18,7 +18,7 @@ public sealed class EmailService : IEmailService
     {
         _host = configuration["Smtp:Host"] ?? "mailhog";
         _port = int.TryParse(configuration["Smtp:Port"], out var p) ? p : 1025;
-        _fromAddress = configuration["Smtp:FromAddress"] ?? "noreply@bitirmeproject.local";
+        _fromAddress = configuration["Smtp:FromAddress"] ?? "noreply@flowgent.local";
         // MailHog accepts anonymous plaintext; real providers (SendGrid, SES, ...)
         // require STARTTLS plus credentials, so both are configurable.
         _enableSsl = bool.TryParse(configuration["Smtp:EnableSsl"], out var ssl) && ssl;

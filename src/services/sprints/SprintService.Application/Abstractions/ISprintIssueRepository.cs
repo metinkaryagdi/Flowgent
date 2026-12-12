@@ -1,6 +1,6 @@
-using BitirmeProject.SprintService.Application.ReadModels;
+using Flowgent.SprintService.Application.ReadModels;
 
-namespace BitirmeProject.SprintService.Application.Abstractions;
+namespace Flowgent.SprintService.Application.Abstractions;
 
 public interface ISprintIssueRepository
 {

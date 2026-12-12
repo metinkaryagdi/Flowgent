@@ -1,6 +1,6 @@
-using BitirmeProject.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.Abstractions;
 
-namespace BitirmeProject.StorageService.Infrastructure.FileSystem;
+namespace Flowgent.StorageService.Infrastructure.FileSystem;
 
 public sealed class FileSystemStorage : IFileStorage
 {

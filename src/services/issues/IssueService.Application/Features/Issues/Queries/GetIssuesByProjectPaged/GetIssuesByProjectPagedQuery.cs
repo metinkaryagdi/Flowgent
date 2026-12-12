@@ -1,7 +1,7 @@
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssuesByProjectPaged;
+namespace Flowgent.IssueService.Application.Features.Issues.Queries.GetIssuesByProjectPaged;
 
 public sealed record GetIssuesByProjectPagedQuery(
     Guid ProjectId,

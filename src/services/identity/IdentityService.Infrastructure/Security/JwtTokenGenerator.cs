@@ -1,13 +1,13 @@
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Options;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Options;
+using Flowgent.IdentityService.Domain.Entities;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 
-namespace BitirmeProject.IdentityService.Infrastructure.Security;
+namespace Flowgent.IdentityService.Infrastructure.Security;
 
 public sealed class JwtTokenGenerator : IJwtTokenGenerator
 {

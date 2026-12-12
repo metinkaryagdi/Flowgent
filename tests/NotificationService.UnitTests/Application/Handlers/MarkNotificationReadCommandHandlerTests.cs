@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Application.DTOs;
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
-using BitirmeProject.NotificationService.Domain.Entities;
-using BitirmeProject.NotificationService.Domain.Enums;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
+using Flowgent.NotificationService.Domain.Entities;
+using Flowgent.NotificationService.Domain.Enums;
 using FluentAssertions;
 using Microsoft.Extensions.Logging.Abstractions;
 using NSubstitute;

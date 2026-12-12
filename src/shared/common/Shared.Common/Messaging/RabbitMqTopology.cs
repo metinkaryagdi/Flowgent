@@ -5,8 +5,8 @@ namespace Shared.Common.Messaging;
 /// </summary>
 public static class RabbitMqTopology
 {
-    public const string EventsExchangeName = "bitirme_events";
-    public const string DeadLetterExchangeName = "bitirme_events.dlx";
+    public const string EventsExchangeName = "flowgent_events";
+    public const string DeadLetterExchangeName = "flowgent_events.dlx";
 
     public static string GetQueueName(string serviceName, string eventType) =>
         $"{serviceName}.{eventType}.queue";

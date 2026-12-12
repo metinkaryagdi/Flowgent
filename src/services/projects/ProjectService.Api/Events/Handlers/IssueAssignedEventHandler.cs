@@ -2,7 +2,7 @@ using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.ProjectService.Api.Events.Handlers;
+namespace Flowgent.ProjectService.Api.Events.Handlers;
 
 public sealed class IssueAssignedEventHandler : IEventHandler<IssueAssignedEvent>
 {

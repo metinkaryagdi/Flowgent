@@ -1,9 +1,9 @@
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Domain.Entities;
-using BitirmeProject.AiService.Infrastructure.Persistence;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Domain.Entities;
+using Flowgent.AiService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.AiService.Infrastructure.Repositories;
+namespace Flowgent.AiService.Infrastructure.Repositories;
 
 public sealed class ProcessedEventRepository : IProcessedEventRepository
 {

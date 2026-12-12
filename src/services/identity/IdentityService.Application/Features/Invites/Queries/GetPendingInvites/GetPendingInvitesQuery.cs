@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Invites.Queries.GetPendingInvites;
+namespace Flowgent.IdentityService.Application.Features.Invites.Queries.GetPendingInvites;
 
 public sealed record GetPendingInvitesQuery(
     Guid OrganizationId,

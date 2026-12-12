@@ -1,14 +1,14 @@
 ﻿using System.Text.Json;
 using AutoMapper;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.Common.Mappings;
-using BitirmeProject.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.Common.Mappings;
+using Flowgent.ProjectService.Application.DTOs;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Commands.UpdateProject;
+namespace Flowgent.ProjectService.Application.Features.Projects.Commands.UpdateProject;
 
 public sealed class UpdateProjectCommandHandler : IRequestHandler<UpdateProjectCommand, ProjectDto>
 {

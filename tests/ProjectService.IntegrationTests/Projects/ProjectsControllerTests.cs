@@ -1,7 +1,7 @@
 using Xunit;
 using System.Net;
 using System.Net.Http.Json;
-using BitirmeProject.ProjectService.Infrastructure.Persistence;
+using Flowgent.ProjectService.Infrastructure.Persistence;
 using FluentAssertions;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;

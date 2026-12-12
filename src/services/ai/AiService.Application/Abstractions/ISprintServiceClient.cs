@@ -1,6 +1,6 @@
-using BitirmeProject.AiService.Application.DTOs;
+using Flowgent.AiService.Application.DTOs;
 
-namespace BitirmeProject.AiService.Application.Abstractions;
+namespace Flowgent.AiService.Application.Abstractions;
 
 public interface ISprintServiceClient
 {

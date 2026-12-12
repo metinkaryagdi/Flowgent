@@ -1,6 +1,6 @@
-using BitirmeProject.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetSprintIssues;
+namespace Flowgent.SprintService.Application.Features.Sprints.Queries.GetSprintIssues;
 
 public sealed record GetSprintIssuesQuery(Guid SprintId) : IRequest<IReadOnlyList<SprintIssueDto>>;

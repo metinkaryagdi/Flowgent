@@ -1,12 +1,12 @@
 using System.IO;
 using System.Security.Claims;
-using BitirmeProject.StorageService.Api.Controllers;
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Application.DTOs;
-using BitirmeProject.StorageService.Application.Features.Files.Commands.DeleteFile;
-using BitirmeProject.StorageService.Application.Features.Files.Commands.FinalizeFile;
-using BitirmeProject.StorageService.Application.Features.Files.Commands.UploadFile;
-using BitirmeProject.StorageService.Domain.Entities;
+using Flowgent.StorageService.Api.Controllers;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.DTOs;
+using Flowgent.StorageService.Application.Features.Files.Commands.DeleteFile;
+using Flowgent.StorageService.Application.Features.Files.Commands.FinalizeFile;
+using Flowgent.StorageService.Application.Features.Files.Commands.UploadFile;
+using Flowgent.StorageService.Domain.Entities;
 using FluentAssertions;
 using MediatR;
 using Microsoft.AspNetCore.Http;
@@ -75,7 +75,7 @@ public sealed class StorageControllerTests
         var repository = Substitute.For<IStorageRepository>();
         var storage = Substitute.For<IFileStorage>();
 
-        mediator.Send(Arg.Any<BitirmeProject.StorageService.Application.Features.Files.Queries.GetFileById.GetFileByIdQuery>(), Arg.Any<CancellationToken>())
+        mediator.Send(Arg.Any<Flowgent.StorageService.Application.Features.Files.Queries.GetFileById.GetFileByIdQuery>(), Arg.Any<CancellationToken>())
             .Returns((StoredFileDto?)null);
 
         var controller = CreateController(mediator, repository, storage, Guid.NewGuid());

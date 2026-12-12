@@ -1,4 +1,4 @@
-namespace BitirmeProject.NotificationService.Api.Background;
+namespace Flowgent.NotificationService.Api.Background;
 
 public sealed class NotificationDeliveryMonitor
 {

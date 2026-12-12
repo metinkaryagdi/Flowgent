@@ -1,4 +1,4 @@
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.AssignIssue;
+using Flowgent.IssueService.Application.Features.Issues.Commands.AssignIssue;
 using FluentAssertions;
 
 namespace IssueService.UnitTests.Application.Validators;

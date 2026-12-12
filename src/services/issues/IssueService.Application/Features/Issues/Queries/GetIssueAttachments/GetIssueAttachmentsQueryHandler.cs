@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueAttachments;
+namespace Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueAttachments;
 
 public sealed class GetIssueAttachmentsQueryHandler : IRequestHandler<GetIssueAttachmentsQuery, IReadOnlyList<IssueAttachmentDto>>
 {

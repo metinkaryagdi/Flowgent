@@ -1,4 +1,4 @@
-﻿namespace BitirmeProject.IdentityService.Domain.Entities;
+﻿namespace Flowgent.IdentityService.Domain.Entities;
 
 public class UserRole
 {

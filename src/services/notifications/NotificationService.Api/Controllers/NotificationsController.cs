@@ -1,13 +1,13 @@
-using BitirmeProject.NotificationService.Application.DTOs;
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
-using BitirmeProject.NotificationService.Application.Features.Notifications.Queries.GetByUser;
+using Flowgent.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
+using Flowgent.NotificationService.Application.Features.Notifications.Queries.GetByUser;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.NotificationService.Api.Controllers;
+namespace Flowgent.NotificationService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/notifications")]

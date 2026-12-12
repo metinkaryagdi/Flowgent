@@ -17,7 +17,7 @@ services:
     volumes:
       - rabbitmq-data:/var/lib/rabbitmq
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD", "rabbitmq-diagnostics", "ping" ]
       interval: 30s
@@ -41,7 +41,7 @@ services:
     volumes:
       - redis-data:/data
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD", "redis-cli", "ping" ]
       interval: 30s
@@ -61,7 +61,7 @@ services:
       - "127.0.0.1:1025:1025" # SMTP
       - "127.0.0.1:8025:8025" # Web UI
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -80,7 +80,7 @@ services:
     volumes:
       - seq-data:/data
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -104,7 +104,7 @@ services:
     volumes:
       - identity-db-data:/var/lib/postgresql/data
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U identity_user -d identitydb" ]
       interval: 10s
@@ -129,7 +129,7 @@ services:
     volumes:
       - project-db-data:/var/lib/postgresql/data
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U project_user -d projectdb" ]
       interval: 10s
@@ -154,7 +154,7 @@ services:
     volumes:
       - issue-db-data:/var/lib/postgresql/data
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U issue_user -d issuedb" ]
       interval: 10s
@@ -179,7 +179,7 @@ services:
     volumes:
       - sprint-db-data:/var/lib/postgresql/data
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U sprint_user -d sprintdb" ]
       interval: 10s
@@ -204,7 +204,7 @@ services:
     volumes:
       - notification-db-data:/var/lib/postgresql/data
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U notification_user -d notificationdb" ]
       interval: 10s
@@ -229,7 +229,7 @@ services:
     volumes:
       - storage-db-data:/var/lib/postgresql/data
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U storage_user -d storagedb" ]
       interval: 10s
@@ -254,7 +254,7 @@ services:
     volumes:
       - ai-db-data:/var/lib/postgresql/data
     networks:
-      - bitirme-net
+      - flowgent-net
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U ai_user -d aidb" ]
       interval: 10s
@@ -302,8 +302,8 @@ services:
       App__BaseUrl: "${APP_BASE_URL:-http://localhost:5174}"
       # JWT
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
       Jwt__ExpirationMinutes: "60"
       # Admin seeder
       SEED_ADMIN: "${SEED_ADMIN:-true}"
@@ -314,11 +314,11 @@ services:
       Smtp__Host: "mailhog"
       Smtp__Port: "1025"
       Smtp__EnableSsl: "false"
-      Smtp__FromAddress: "noreply@bitirmeproject.local"
+      Smtp__FromAddress: "noreply@flowgent.local"
     ports:
       - "5001:8080"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -347,13 +347,13 @@ services:
       RabbitMQ__Password: "${RABBITMQ_PASS:?RABBITMQ_PASS is required}"
       RabbitMQ__VirtualHost: "/"
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
       Jwt__ExpirationMinutes: "60"
     ports:
       - "5002:8080"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -383,14 +383,14 @@ services:
       RabbitMQ__VirtualHost: "/"
       Services__StorageService: "http://storage-api:8080"
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
       Jwt__ExpirationMinutes: "60"
       InternalService__ApiKey: "${INTERNAL_SERVICE_API_KEY:?INTERNAL_SERVICE_API_KEY is required}"
     ports:
       - "5003:8080"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -419,14 +419,14 @@ services:
       RabbitMQ__Password: "${RABBITMQ_PASS:?RABBITMQ_PASS is required}"
       RabbitMQ__VirtualHost: "/"
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
       Jwt__ExpirationMinutes: "60"
       InternalService__ApiKey: "${INTERNAL_SERVICE_API_KEY:?INTERNAL_SERVICE_API_KEY is required}"
     ports:
       - "5004:8080"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -458,13 +458,13 @@ services:
       RabbitMQ__Password: "${RABBITMQ_PASS:?RABBITMQ_PASS is required}"
       RabbitMQ__VirtualHost: "/"
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
       Jwt__ExpirationMinutes: "60"
     ports:
       - "5005:8080"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -486,14 +486,14 @@ services:
       ConnectionStrings__StorageDatabase: "Host=storage-db;Port=5432;Database=storagedb;Username=storage_user;Password=${STORAGE_DB_PASS:?STORAGE_DB_PASS is required}"
       Storage__RootPath: "storage-uploads"
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
     ports:
       - "5007:8080"
     volumes:
       - storage-uploads:/app/storage-uploads
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -529,15 +529,15 @@ services:
       RabbitMQ__VirtualHost: "/"
       Seq__ServerUrl: "http://seq:5341"
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
       InternalService__ApiKey: "${INTERNAL_SERVICE_API_KEY:?INTERNAL_SERVICE_API_KEY is required}"
     extra_hosts:
       - "host.docker.internal:host-gateway"
     ports:
       - "5008:8080"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -563,12 +563,12 @@ services:
       ASPNETCORE_ENVIRONMENT: "${ASPNETCORE_ENVIRONMENT:-Development}"
       ASPNETCORE_HTTP_PORTS: "8080"
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
     ports:
       - "5006:8080"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -605,8 +605,8 @@ services:
       # in-memory cache gives each one its own revocation window.
       ConnectionStrings__Redis: "redis:6379,password=${REDIS_PASS:?REDIS_PASS is required}"
       Jwt__Secret: "${JWT_SECRET:?JWT_SECRET is required}"
-      Jwt__Issuer: "${JWT_ISSUER:-BitirmeProject.IdentityService}"
-      Jwt__Audience: "${JWT_AUDIENCE:-BitirmeProject.Clients}"
+      Jwt__Issuer: "${JWT_ISSUER:-Flowgent.IdentityService}"
+      Jwt__Audience: "${JWT_AUDIENCE:-Flowgent.Clients}"
       Cors__AllowedOrigins__0: "http://localhost:5174"
       Cors__AllowedOrigins__1: "http://localhost:3000"
       # Origin the browser actually loads the SPA from. Only differs from
@@ -615,7 +615,7 @@ services:
     ports:
       - "5000:8080"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -647,7 +647,7 @@ services:
       - /app/node_modules
     command: sh -c "npm ci && npm run dev -- --host 0.0.0.0 --port 5174"
     networks:
-      - bitirme-net
+      - flowgent-net
     deploy:
       resources:
         limits:
@@ -659,7 +659,7 @@ services:
 # ============================================
 
 networks:
-  bitirme-net:
+  flowgent-net:
     driver: bridge
 
 # ============================================

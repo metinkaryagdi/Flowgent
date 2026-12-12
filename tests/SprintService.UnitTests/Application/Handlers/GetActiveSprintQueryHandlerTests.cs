@@ -1,8 +1,8 @@
 using AutoMapper;
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
-using BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetActiveSprint;
-using BitirmeProject.SprintService.Domain.Entities;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.Features.Sprints.Queries.GetActiveSprint;
+using Flowgent.SprintService.Domain.Entities;
 using FluentAssertions;
 using NSubstitute;
 

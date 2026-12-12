@@ -1,12 +1,12 @@
 ﻿using System.Text.Json;
 using AutoMapper;
 using System.Diagnostics;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.Common.Mappings;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Application.ReadModels;
-using BitirmeProject.IssueService.Domain.Entities;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.Common.Mappings;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.ReadModels;
+using Flowgent.IssueService.Domain.Entities;
+using Flowgent.IssueService.Domain.Enums;
 using MediatR;
 using Microsoft.Extensions.Caching.Distributed;
 using Microsoft.Extensions.Logging;
@@ -14,7 +14,7 @@ using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.ChangeIssueStatus;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.ChangeIssueStatus;
 
 public sealed class ChangeIssueStatusCommandHandler : IRequestHandler<ChangeIssueStatusCommand, IssueDto>
 {

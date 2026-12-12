@@ -1,4 +1,4 @@
-namespace BitirmeProject.AiService.Application.Common;
+namespace Flowgent.AiService.Application.Common;
 
 public static class PromptSanitizer
 {

@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Organizations.Commands.CreateOrganization;
+namespace Flowgent.IdentityService.Application.Features.Organizations.Commands.CreateOrganization;
 
 public sealed class CreateOrganizationCommandValidator : AbstractValidator<CreateOrganizationCommand>
 {

@@ -1,9 +1,9 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Abstractions;
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Features.Invites.Commands.SendInvite;
-using BitirmeProject.IdentityService.Domain.Entities;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Features.Invites.Commands.SendInvite;
+using Flowgent.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Enums;
 using FluentAssertions;
 using Microsoft.Extensions.Logging.Abstractions;
 using NSubstitute;

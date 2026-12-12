@@ -1,10 +1,10 @@
 using AutoMapper;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueById;
-using BitirmeProject.IssueService.Application.ReadModels;
-using BitirmeProject.IssueService.Domain.Entities;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueById;
+using Flowgent.IssueService.Application.ReadModels;
+using Flowgent.IssueService.Domain.Entities;
+using Flowgent.IssueService.Domain.Enums;
 using FluentAssertions;
 using NSubstitute;
 

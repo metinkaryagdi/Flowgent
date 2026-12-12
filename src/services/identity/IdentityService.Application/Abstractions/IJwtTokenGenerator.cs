@@ -1,6 +1,6 @@
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Entities;
 
-namespace BitirmeProject.IdentityService.Application.Abstractions;
+namespace Flowgent.IdentityService.Application.Abstractions;
 
 public sealed record JwtTokenResult(string AccessToken, DateTime ExpiresAt);
 

@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Application.DTOs;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.StorageService.Application.Features.Files.Queries.GetFileById;
+namespace Flowgent.StorageService.Application.Features.Files.Queries.GetFileById;
 
 public sealed class GetFileByIdQueryHandler : IRequestHandler<GetFileByIdQuery, StoredFileDto?>
 {

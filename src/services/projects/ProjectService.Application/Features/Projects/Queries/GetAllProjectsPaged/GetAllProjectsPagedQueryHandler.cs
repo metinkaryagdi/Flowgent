@@ -1,9 +1,9 @@
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.Common.Mappings;
-using BitirmeProject.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.Common.Mappings;
+using Flowgent.ProjectService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Queries.GetAllProjectsPaged;
+namespace Flowgent.ProjectService.Application.Features.Projects.Queries.GetAllProjectsPaged;
 
 public sealed class GetAllProjectsPagedQueryHandler
     : IRequestHandler<GetAllProjectsPagedQuery, PagedResult<ProjectDto>>

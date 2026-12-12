@@ -1,6 +1,6 @@
 using Xunit;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Infrastructure.Persistence;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Infrastructure.Persistence;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.EntityFrameworkCore;
@@ -39,7 +39,7 @@ public sealed class IdentityWebAppFactory : WebApplicationFactory<Program>, IAsy
             {
                 ["SEED_ADMIN"] = "true",
                 ["ADMIN_PASSWORD"] = "IntegrationTest!Admin1",
-                ["ADMIN_EMAIL"] = "admin@bitirme.local",
+                ["ADMIN_EMAIL"] = "admin@flowgent.local",
                 ["ADMIN_USERNAME"] = "admin"
             });
         });

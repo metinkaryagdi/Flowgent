@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.Login;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.Login;
 
 public sealed class LoginCommandValidator : AbstractValidator<LoginCommand>
 {

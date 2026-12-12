@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.ResendVerification;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.ResendVerification;
 
 public sealed class ResendVerificationCommandValidator : AbstractValidator<ResendVerificationCommand>
 {

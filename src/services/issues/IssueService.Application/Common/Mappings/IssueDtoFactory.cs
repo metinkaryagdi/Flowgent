@@ -1,7 +1,7 @@
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Domain.Entities;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Domain.Entities;
 
-namespace BitirmeProject.IssueService.Application.Common.Mappings;
+namespace Flowgent.IssueService.Application.Common.Mappings;
 
 internal static class IssueDtoFactory
 {

@@ -1,8 +1,8 @@
-using BitirmeProject.AiService.Domain.Entities;
+using Flowgent.AiService.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace BitirmeProject.AiService.Infrastructure.Persistence.Configurations;
+namespace Flowgent.AiService.Infrastructure.Persistence.Configurations;
 
 public sealed class AiToolExecutionConfiguration : IEntityTypeConfiguration<AiToolExecution>
 {

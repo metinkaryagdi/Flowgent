@@ -1,6 +1,6 @@
 ﻿using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.Refresh;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.Refresh;
 
 public sealed class RefreshTokenCommandValidator : AbstractValidator<RefreshTokenCommand>
 {

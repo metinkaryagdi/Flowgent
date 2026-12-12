@@ -1,4 +1,4 @@
-# ER Diyagramı — BitirmeProject
+# ER Diyagramı — Flowgent
 
 > Mikroservis mimarisi: her servisin kendi PostgreSQL veritabanı vardır.
 > Servisler arası ilişkiler **logical FK** (kesik çizgi `..` ile) olarak gösterilmiştir —

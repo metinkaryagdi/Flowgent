@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
+namespace Flowgent.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
 
 public sealed class CreateNotificationCommandValidator : AbstractValidator<CreateNotificationCommand>
 {

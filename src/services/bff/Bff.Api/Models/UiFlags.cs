@@ -1,4 +1,4 @@
-namespace BitirmeProject.Bff.Api.Models;
+namespace Flowgent.Bff.Api.Models;
 
 public sealed class UiFlags
 {

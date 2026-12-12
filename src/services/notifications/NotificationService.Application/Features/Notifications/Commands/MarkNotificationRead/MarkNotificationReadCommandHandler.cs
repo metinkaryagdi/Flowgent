@@ -1,14 +1,14 @@
 using AutoMapper;
 using System.Text.Json;
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Application.DTOs;
 using MediatR;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
+namespace Flowgent.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
 
 public sealed class MarkNotificationReadCommandHandler : IRequestHandler<MarkNotificationReadCommand, NotificationDto>
 {

@@ -1,10 +1,10 @@
-﻿using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Domain.Entities;
+﻿using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Domain.Entities;
 using MediatR;
 using AutoMapper;
 
-namespace BitirmeProject.IdentityService.Application.Features.Roles.Commands.CreateRole;
+namespace Flowgent.IdentityService.Application.Features.Roles.Commands.CreateRole;
 
 public sealed class CreateRoleCommandHandler
     : IRequestHandler<CreateRoleCommand, RoleDto>

@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Commands.RemoveMember;
+namespace Flowgent.ProjectService.Application.Features.Projects.Commands.RemoveMember;
 
 public sealed class RemoveMemberCommandValidator : AbstractValidator<RemoveMemberCommand>
 {

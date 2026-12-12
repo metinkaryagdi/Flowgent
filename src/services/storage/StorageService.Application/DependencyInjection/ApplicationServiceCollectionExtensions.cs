@@ -2,10 +2,10 @@ using AutoMapper;
 using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
-using BitirmeProject.StorageService.Application.Common.Mappings;
-using BitirmeProject.StorageService.Application.Common.Behaviors;
+using Flowgent.StorageService.Application.Common.Mappings;
+using Flowgent.StorageService.Application.Common.Behaviors;
 
-namespace BitirmeProject.StorageService.Application.DependencyInjection;
+namespace Flowgent.StorageService.Application.DependencyInjection;
 
 public static class ApplicationServiceCollectionExtensions
 {

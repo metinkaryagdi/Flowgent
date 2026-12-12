@@ -1,7 +1,7 @@
-﻿using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.Features.Sprints.Queries.GetSprintVelocity;
-using BitirmeProject.SprintService.Application.ReadModels;
-using BitirmeProject.SprintService.Domain.Entities;
+﻿using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.Features.Sprints.Queries.GetSprintVelocity;
+using Flowgent.SprintService.Application.ReadModels;
+using Flowgent.SprintService.Domain.Entities;
 using FluentAssertions;
 using NSubstitute;
 

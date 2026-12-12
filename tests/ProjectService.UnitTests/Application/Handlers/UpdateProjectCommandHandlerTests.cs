@@ -1,8 +1,8 @@
 using AutoMapper;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.DTOs;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.UpdateProject;
-using BitirmeProject.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.UpdateProject;
+using Flowgent.ProjectService.Domain.Entities;
 using FluentAssertions;
 using NSubstitute;
 using Shared.Abstractions.Exceptions;

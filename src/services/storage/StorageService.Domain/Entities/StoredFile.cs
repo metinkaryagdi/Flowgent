@@ -1,6 +1,6 @@
-using BitirmeProject.StorageService.Domain.Enums;
+using Flowgent.StorageService.Domain.Enums;
 
-namespace BitirmeProject.StorageService.Domain.Entities;
+namespace Flowgent.StorageService.Domain.Entities;
 
 /// <summary>
 /// Represents a stored file (blob + minimal metadata).

@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Application.Common;
+namespace Flowgent.IdentityService.Application.Common;
 
 public static class DefaultIdentityRoles
 {

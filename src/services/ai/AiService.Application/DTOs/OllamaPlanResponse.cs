@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace BitirmeProject.AiService.Application.DTOs;
+namespace Flowgent.AiService.Application.DTOs;
 
 /// <summary>
 /// JSON structure Ollama is expected to return for plan generation.

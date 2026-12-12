@@ -1,7 +1,7 @@
-using BitirmeProject.AiService.Domain.Entities;
+using Flowgent.AiService.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.AiService.Infrastructure.Persistence;
+namespace Flowgent.AiService.Infrastructure.Persistence;
 
 public sealed class AiDbContext : DbContext
 {

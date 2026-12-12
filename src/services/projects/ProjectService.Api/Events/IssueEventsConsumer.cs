@@ -6,15 +6,15 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using RabbitMQ.Client;
 using RabbitMQ.Client.Events;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Domain.Entities;
-using BitirmeProject.ProjectService.Infrastructure.Persistence;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Infrastructure.Persistence;
 using Shared.Abstractions.Messaging;
 using Shared.Common.Logging;
 using Shared.Common.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.ProjectService.Api.Events;
+namespace Flowgent.ProjectService.Api.Events;
 
 public sealed class IssueEventsConsumer : BackgroundService
 {

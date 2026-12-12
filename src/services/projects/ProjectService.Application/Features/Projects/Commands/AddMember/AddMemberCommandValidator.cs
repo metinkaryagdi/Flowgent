@@ -1,7 +1,7 @@
-using BitirmeProject.ProjectService.Domain.Enums;
+using Flowgent.ProjectService.Domain.Enums;
 using FluentValidation;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Commands.AddMember;
+namespace Flowgent.ProjectService.Application.Features.Projects.Commands.AddMember;
 
 public sealed class AddMemberCommandValidator : AbstractValidator<AddMemberCommand>
 {

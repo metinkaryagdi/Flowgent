@@ -1,10 +1,10 @@
 using AutoMapper;
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Application.DTOs;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.DTOs;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.StorageService.Application.Features.Files.Commands.FinalizeFile;
+namespace Flowgent.StorageService.Application.Features.Files.Commands.FinalizeFile;
 
 public sealed class FinalizeFileCommandHandler : IRequestHandler<FinalizeFileCommand, StoredFileDto>
 {

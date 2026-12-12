@@ -1,11 +1,11 @@
 using System.Security.Cryptography;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Options;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Options;
+using Flowgent.IdentityService.Domain.Entities;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
-namespace BitirmeProject.IdentityService.Application.Common;
+namespace Flowgent.IdentityService.Application.Common;
 
 /// <summary>Issues and emails single-use email-verification links.</summary>
 public interface IEmailVerificationIssuer

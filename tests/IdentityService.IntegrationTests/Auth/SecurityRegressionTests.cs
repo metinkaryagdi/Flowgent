@@ -5,8 +5,8 @@ using FluentAssertions;
 using IdentityService.IntegrationTests.Fixtures;
 using Microsoft.Extensions.Configuration;
 using NSubstitute;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Infrastructure.Persistence;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Infrastructure.Persistence;
 
 namespace IdentityService.IntegrationTests.Auth;
 

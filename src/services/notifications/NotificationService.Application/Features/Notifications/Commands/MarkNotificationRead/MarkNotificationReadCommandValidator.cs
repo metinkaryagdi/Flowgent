@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
+namespace Flowgent.NotificationService.Application.Features.Notifications.Commands.MarkNotificationRead;
 
 public sealed class MarkNotificationReadCommandValidator : AbstractValidator<MarkNotificationReadCommand>
 {

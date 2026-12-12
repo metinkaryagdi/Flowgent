@@ -1,7 +1,7 @@
-﻿using BitirmeProject.IdentityService.Application.Abstractions;
+﻿using Flowgent.IdentityService.Application.Abstractions;
 using Microsoft.AspNetCore.Identity;
 
-namespace BitirmeProject.IdentityService.Infrastructure.Security;
+namespace Flowgent.IdentityService.Infrastructure.Security;
 
 public sealed class PasswordHasherAdapter : IPasswordHasher
 {

@@ -1,8 +1,8 @@
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Domain.Enums;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.UpdateIssue;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.UpdateIssue;
 
 public sealed record UpdateIssueCommand(
     Guid IssueId,

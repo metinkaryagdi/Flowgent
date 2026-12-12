@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Application.Abstractions;
+namespace Flowgent.IdentityService.Application.Abstractions;
 
 public interface IEmailService
 {

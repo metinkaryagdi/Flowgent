@@ -1,7 +1,7 @@
 using Xunit;
 using System.Net;
 using System.Net.Http.Json;
-using BitirmeProject.IdentityService.Infrastructure.Persistence;
+using Flowgent.IdentityService.Infrastructure.Persistence;
 using FluentAssertions;
 using IdentityService.IntegrationTests.Fixtures;
 using IdentityService.IntegrationTests.Helpers;

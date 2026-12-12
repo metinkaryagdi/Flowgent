@@ -1,4 +1,4 @@
-namespace BitirmeProject.StorageService.Application.Abstractions;
+namespace Flowgent.StorageService.Application.Abstractions;
 
 public interface IFileStorage
 {

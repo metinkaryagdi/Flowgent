@@ -1,12 +1,12 @@
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Application.DTOs;
-using BitirmeProject.AiService.Infrastructure.Options;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Application.DTOs;
+using Flowgent.AiService.Infrastructure.Options;
 using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
 using Microsoft.Extensions.Options;
 
-namespace BitirmeProject.AiService.Infrastructure.Clients;
+namespace Flowgent.AiService.Infrastructure.Clients;
 
 public sealed class IssueServiceClient : IIssueServiceClient
 {

@@ -8,8 +8,8 @@ namespace IssueService.IntegrationTests.Helpers;
 public static class JwtTestHelper
 {
     private const string Secret = "YourSuperSecretKeyForJwtTokenGenerationMinimum32Characters";
-    private const string Issuer = "BitirmeProject.IdentityService";
-    private const string Audience = "BitirmeProject.Clients";
+    private const string Issuer = "Flowgent.IdentityService";
+    private const string Audience = "Flowgent.Clients";
 
     public static string GenerateToken(
         Guid userId,

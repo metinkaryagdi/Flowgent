@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Commands.CreateProject;
+namespace Flowgent.ProjectService.Application.Features.Projects.Commands.CreateProject;
 
 public sealed class CreateProjectCommandValidator : AbstractValidator<CreateProjectCommand>
 {

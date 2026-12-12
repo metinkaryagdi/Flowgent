@@ -1,8 +1,8 @@
-using BitirmeProject.AiService.Application.Abstractions;
-using BitirmeProject.AiService.Domain.Entities;
-using BitirmeProject.AiService.Infrastructure.Persistence;
+using Flowgent.AiService.Application.Abstractions;
+using Flowgent.AiService.Domain.Entities;
+using Flowgent.AiService.Infrastructure.Persistence;
 
-namespace BitirmeProject.AiService.Infrastructure.Repositories;
+namespace Flowgent.AiService.Infrastructure.Repositories;
 
 public sealed class AiToolExecutionRepository : IAiToolExecutionRepository
 {

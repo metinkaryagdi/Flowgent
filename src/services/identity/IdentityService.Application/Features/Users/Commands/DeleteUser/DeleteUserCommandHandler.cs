@@ -1,4 +1,4 @@
-﻿using BitirmeProject.IdentityService.Application.Abstractions;
+﻿using Flowgent.IdentityService.Application.Abstractions;
 using MediatR;
 
 namespace IdentityService.Application.Features.Users.Commands.DeleteUser;

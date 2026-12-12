@@ -1,5 +1,5 @@
-using BitirmeProject.IssueService.Domain.Entities;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Domain.Entities;
+using Flowgent.IssueService.Domain.Enums;
 using FluentAssertions;
 using Shared.Abstractions.Exceptions;
 

@@ -1,19 +1,19 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Features.Invites.Commands.AcceptInvite;
-using BitirmeProject.IdentityService.Application.Features.Invites.Commands.AcceptInviteExisting;
-using BitirmeProject.IdentityService.Application.Features.Invites.Commands.RevokeInvite;
-using BitirmeProject.IdentityService.Application.Features.Invites.Commands.SendInvite;
-using BitirmeProject.IdentityService.Application.Features.Invites.Queries.GetPendingInvites;
-using BitirmeProject.IdentityService.Application.Features.Invites.Queries.ValidateInviteToken;
-using BitirmeProject.IdentityService.Domain.Entities;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Features.Invites.Commands.AcceptInvite;
+using Flowgent.IdentityService.Application.Features.Invites.Commands.AcceptInviteExisting;
+using Flowgent.IdentityService.Application.Features.Invites.Commands.RevokeInvite;
+using Flowgent.IdentityService.Application.Features.Invites.Commands.SendInvite;
+using Flowgent.IdentityService.Application.Features.Invites.Queries.GetPendingInvites;
+using Flowgent.IdentityService.Application.Features.Invites.Queries.ValidateInviteToken;
+using Flowgent.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Enums;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.IdentityService.Api.Controllers;
+namespace Flowgent.IdentityService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/identity/invites")]

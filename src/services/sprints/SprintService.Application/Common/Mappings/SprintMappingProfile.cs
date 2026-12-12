@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.SprintService.Application.DTOs;
-using BitirmeProject.SprintService.Application.ReadModels;
-using BitirmeProject.SprintService.Domain.Entities;
+using Flowgent.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.ReadModels;
+using Flowgent.SprintService.Domain.Entities;
 
-namespace BitirmeProject.SprintService.Application.Common.Mappings;
+namespace Flowgent.SprintService.Application.Common.Mappings;
 
 public sealed class SprintMappingProfile : Profile
 {

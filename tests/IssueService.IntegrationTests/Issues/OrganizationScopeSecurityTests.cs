@@ -1,7 +1,7 @@
 using Xunit;
 using System.Net;
 using System.Net.Http.Json;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Domain.Enums;
 using FluentAssertions;
 using IssueService.IntegrationTests.Fixtures;
 using IssueService.IntegrationTests.Helpers;

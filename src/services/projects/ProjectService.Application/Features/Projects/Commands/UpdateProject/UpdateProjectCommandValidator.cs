@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Commands.UpdateProject;
+namespace Flowgent.ProjectService.Application.Features.Projects.Commands.UpdateProject;
 
 public sealed class UpdateProjectCommandValidator : AbstractValidator<UpdateProjectCommand>
 {

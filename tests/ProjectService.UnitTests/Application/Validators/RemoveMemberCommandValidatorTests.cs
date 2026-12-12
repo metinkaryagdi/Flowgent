@@ -1,4 +1,4 @@
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.RemoveMember;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.RemoveMember;
 using FluentAssertions;
 
 namespace ProjectService.UnitTests.Application.Validators;

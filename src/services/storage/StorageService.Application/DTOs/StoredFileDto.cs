@@ -1,6 +1,6 @@
-using BitirmeProject.StorageService.Domain.Enums;
+using Flowgent.StorageService.Domain.Enums;
 
-namespace BitirmeProject.StorageService.Application.DTOs;
+namespace Flowgent.StorageService.Application.DTOs;
 
 public sealed class StoredFileDto
 {

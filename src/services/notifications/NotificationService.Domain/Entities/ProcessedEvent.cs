@@ -1,4 +1,4 @@
-namespace BitirmeProject.NotificationService.Domain.Entities;
+namespace Flowgent.NotificationService.Domain.Entities;
 
 public sealed class ProcessedEvent
 {

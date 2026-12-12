@@ -1,7 +1,7 @@
-﻿using BitirmeProject.IdentityService.Application.DTOs;
+﻿using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Commands.UpdateUser;
+namespace Flowgent.IdentityService.Application.Features.Users.Commands.UpdateUser;
 
 public sealed record UpdateUserCommand(
     Guid Id,

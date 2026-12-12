@@ -5,7 +5,7 @@ using FluentAssertions;
 using IdentityService.IntegrationTests.Fixtures;
 using IdentityService.IntegrationTests.Helpers;
 using Microsoft.Extensions.DependencyInjection;
-using BitirmeProject.IdentityService.Infrastructure.Persistence;
+using Flowgent.IdentityService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
 namespace IdentityService.IntegrationTests.Auth;
@@ -49,7 +49,7 @@ public sealed class AuthControllerTests : IClassFixture<IdentityWebAppFactory>
         using var scope = _factory.Services.CreateScope();
         var db = scope.ServiceProvider.GetRequiredService<IdentityDbContext>();
         var user = await db.Users.AsNoTracking().SingleAsync(u => u.Email == request.Email);
-        user.Status.Should().Be(BitirmeProject.IdentityService.Domain.Enums.UserStatus.Pending);
+        user.Status.Should().Be(Flowgent.IdentityService.Domain.Enums.UserStatus.Pending);
         user.EmailVerifiedAt.Should().BeNull();
     }
 

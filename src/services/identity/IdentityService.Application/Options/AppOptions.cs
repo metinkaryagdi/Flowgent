@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Application.Options;
+namespace Flowgent.IdentityService.Application.Options;
 
 /// <summary>
 /// Public-facing web application settings.

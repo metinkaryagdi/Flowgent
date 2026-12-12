@@ -1,5 +1,5 @@
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Domain.Entities;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Domain.Entities;
 using FluentAssertions;
 using NSubstitute;
 

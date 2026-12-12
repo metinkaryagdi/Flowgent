@@ -1,6 +1,6 @@
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Domain.Enums;
 
-namespace BitirmeProject.IssueService.Domain.Entities;
+namespace Flowgent.IssueService.Domain.Entities;
 
 public sealed class IssueAudit
 {

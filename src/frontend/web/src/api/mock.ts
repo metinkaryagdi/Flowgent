@@ -81,7 +81,7 @@ const safeSet = (key: string, value: unknown) => {
 const defaultUser: UserDto = {
     id: 'demo-user-1',
     userName: 'Demo Kullanici',
-    email: 'demo@bitirme.dev',
+    email: 'demo@flowgent.dev',
     isActive: true,
     createdAt: '2024-01-01T00:00:00Z',
 };
@@ -106,7 +106,7 @@ const seedProjects = (): ProjectDto[] => {
     return [
         {
             id: 'proj-1',
-            name: 'Bitirme Platformu',
+            name: 'Flowgent Platformu',
             key: 'BP',
             ownerUserId: user.id,
             isArchived: false,
@@ -212,14 +212,14 @@ const seedUsers = (): UserDto[] => [
     {
         id: 'demo-user-2',
         userName: 'Ayse Yilmaz',
-        email: 'ayse@bitirme.dev',
+        email: 'ayse@flowgent.dev',
         isActive: true,
         createdAt: '2024-01-20T08:10:00Z',
     },
     {
         id: 'demo-user-3',
         userName: 'Mehmet Kaya',
-        email: 'mehmet@bitirme.dev',
+        email: 'mehmet@flowgent.dev',
         isActive: false,
         createdAt: '2024-02-12T10:45:00Z',
     },

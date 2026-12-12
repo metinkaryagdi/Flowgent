@@ -1,14 +1,14 @@
 using AutoMapper;
-using BitirmeProject.NotificationService.Api.Hubs;
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Application.DTOs;
-using BitirmeProject.NotificationService.Domain.Enums;
+using Flowgent.NotificationService.Api.Hubs;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Domain.Enums;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.NotificationService.Api.Background;
+namespace Flowgent.NotificationService.Api.Background;
 
 public sealed class NotificationDeliveryWorker : BackgroundService
 {

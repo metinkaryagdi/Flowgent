@@ -1,8 +1,8 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.Revoke;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.Revoke;
 
 public sealed class RevokeTokenCommandHandler : IRequestHandler<RevokeTokenCommand>
 {

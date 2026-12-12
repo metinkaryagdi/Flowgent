@@ -1,4 +1,4 @@
-namespace BitirmeProject.NotificationService.Domain.Enums;
+namespace Flowgent.NotificationService.Domain.Enums;
 
 public enum NotificationStatus
 {

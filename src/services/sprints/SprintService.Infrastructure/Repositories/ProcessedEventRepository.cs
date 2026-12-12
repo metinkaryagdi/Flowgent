@@ -1,9 +1,9 @@
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Domain.Entities;
-using BitirmeProject.SprintService.Infrastructure.Persistence;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Domain.Entities;
+using Flowgent.SprintService.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.SprintService.Infrastructure.Repositories;
+namespace Flowgent.SprintService.Infrastructure.Repositories;
 
 public sealed class ProcessedEventRepository : IProcessedEventRepository
 {

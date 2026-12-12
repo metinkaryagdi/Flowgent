@@ -1,19 +1,19 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Application.Common;
-using BitirmeProject.IdentityService.Application.Features.Users.Commands.AssignRoleToUser;
-using BitirmeProject.IdentityService.Application.Features.Users.Commands.DeleteMyAccount;
-using BitirmeProject.IdentityService.Application.Features.Users.Commands.RegisterUser;
-using BitirmeProject.IdentityService.Application.Features.Users.Commands.UpdateUser;
-using BitirmeProject.IdentityService.Application.Features.Users.Queries.GetUserById;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.Features.Users.Commands.AssignRoleToUser;
+using Flowgent.IdentityService.Application.Features.Users.Commands.DeleteMyAccount;
+using Flowgent.IdentityService.Application.Features.Users.Commands.RegisterUser;
+using Flowgent.IdentityService.Application.Features.Users.Commands.UpdateUser;
+using Flowgent.IdentityService.Application.Features.Users.Queries.GetUserById;
+using Flowgent.IdentityService.Domain.Enums;
 using IdentityService.Application.Features.Users.Commands.DeleteUser;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Shared.Common.Extensions;
 
-namespace BitirmeProject.IdentityService.Api.Controllers;
+namespace Flowgent.IdentityService.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/identity/users")]

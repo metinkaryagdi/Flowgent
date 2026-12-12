@@ -1,4 +1,4 @@
-namespace BitirmeProject.SprintService.Domain.Enums;
+namespace Flowgent.SprintService.Domain.Enums;
 
 public enum SprintCarryOverPolicy
 {

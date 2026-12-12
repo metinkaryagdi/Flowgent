@@ -1,11 +1,11 @@
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.ReadModels;
-using BitirmeProject.SprintService.Domain.Entities;
-using BitirmeProject.SprintService.Domain.Enums;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.ReadModels;
+using Flowgent.SprintService.Domain.Entities;
+using Flowgent.SprintService.Domain.Enums;
 using Microsoft.EntityFrameworkCore;
 using Shared.Abstractions.Messaging;
 
-namespace BitirmeProject.SprintService.Infrastructure.Persistence;
+namespace Flowgent.SprintService.Infrastructure.Persistence;
 
 public sealed class SprintDbContext : DbContext, IUnitOfWork
 {

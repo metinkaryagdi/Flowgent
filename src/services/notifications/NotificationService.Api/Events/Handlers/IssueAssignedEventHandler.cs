@@ -1,10 +1,10 @@
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
 using MediatR;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.NotificationService.Api.Events.Handlers;
+namespace Flowgent.NotificationService.Api.Events.Handlers;
 
 public sealed class IssueAssignedEventHandler : IEventHandler<IssueAssignedEvent>
 {

@@ -1,8 +1,8 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
-using BitirmeProject.IdentityService.Application.Features.Auth.Commands.Register;
-using BitirmeProject.IdentityService.Domain.Entities;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.Features.Auth.Commands.Register;
+using Flowgent.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Enums;
 using FluentAssertions;
 using NSubstitute;
 using Shared.Abstractions.Messaging;

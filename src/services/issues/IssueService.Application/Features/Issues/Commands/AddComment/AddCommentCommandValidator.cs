@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.AddComment;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.AddComment;
 
 public sealed class AddCommentCommandValidator : AbstractValidator<AddCommentCommand>
 {

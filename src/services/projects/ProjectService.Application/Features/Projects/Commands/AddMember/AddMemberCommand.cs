@@ -1,8 +1,8 @@
-using BitirmeProject.ProjectService.Domain.Enums;
-using BitirmeProject.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Domain.Enums;
+using Flowgent.ProjectService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.ProjectService.Application.Features.Projects.Commands.AddMember;
+namespace Flowgent.ProjectService.Application.Features.Projects.Commands.AddMember;
 
 public sealed record AddMemberCommand(
     Guid ProjectId,

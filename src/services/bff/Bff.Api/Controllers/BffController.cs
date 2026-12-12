@@ -3,12 +3,12 @@ using System.Security.Claims;
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using BitirmeProject.Bff.Api.Models;
+using Flowgent.Bff.Api.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 
-namespace BitirmeProject.Bff.Api.Controllers;
+namespace Flowgent.Bff.Api.Controllers;
 
 [ApiController]
 [Route("api/v1/bff")]

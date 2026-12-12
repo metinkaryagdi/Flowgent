@@ -1,4 +1,4 @@
-// BitirmeProject — Servisler Arası Event Akışı
+// Flowgent — Servisler Arası Event Akışı
 // dbdiagram.io: New Diagram → bu dosyayı yapıştır
 //
 // Her tablo = bir mikroservis (kendi PostgreSQL DB'si)
@@ -6,7 +6,7 @@
 // Kolonlar: publishes_* (yayınlanan event'ler), consumes_* (dinlenen event'ler)
 // İlişki çizgileri = RabbitMQ üzerinden akan event'ler
 
-Project bitirme_event_flow {
+Project flowgent_event_flow {
   database_type: 'Microservices'
   Note: '7 mikroservis, RabbitMQ event-driven iletişim'
 }

@@ -1,8 +1,8 @@
 ﻿using AutoMapper;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Domain.Entities;
 
-namespace BitirmeProject.IdentityService.Application.Common.Mappings;
+namespace Flowgent.IdentityService.Application.Common.Mappings;
 
 public sealed class IdentityMappingProfile : Profile
 {

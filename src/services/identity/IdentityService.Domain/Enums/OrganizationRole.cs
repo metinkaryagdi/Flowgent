@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Domain.Enums;
+namespace Flowgent.IdentityService.Domain.Enums;
 
 public enum OrganizationRole
 {

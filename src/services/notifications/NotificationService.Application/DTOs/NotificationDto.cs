@@ -1,6 +1,6 @@
-using BitirmeProject.NotificationService.Domain.Enums;
+using Flowgent.NotificationService.Domain.Enums;
 
-namespace BitirmeProject.NotificationService.Application.DTOs;
+namespace Flowgent.NotificationService.Application.DTOs;
 
 public sealed class NotificationDto
 {

@@ -3,7 +3,7 @@ using RabbitMQ.Client;
 using RabbitMQ.Client.Exceptions;
 using Shared.Common.Messaging;
 
-namespace BitirmeProject.NotificationService.Api.Health;
+namespace Flowgent.NotificationService.Api.Health;
 
 public sealed class NotificationDlqHealthCheck : IHealthCheck
 {

@@ -1,7 +1,7 @@
-using BitirmeProject.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Invites.Commands.AcceptInvite;
+namespace Flowgent.IdentityService.Application.Features.Invites.Commands.AcceptInvite;
 
 public sealed record AcceptInviteCommand(
     Guid Token,

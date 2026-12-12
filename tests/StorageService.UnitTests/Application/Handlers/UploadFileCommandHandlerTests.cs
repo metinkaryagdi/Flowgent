@@ -1,8 +1,8 @@
 using AutoMapper;
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Application.DTOs;
-using BitirmeProject.StorageService.Application.Features.Files.Commands.UploadFile;
-using BitirmeProject.StorageService.Domain.Entities;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.DTOs;
+using Flowgent.StorageService.Application.Features.Files.Commands.UploadFile;
+using Flowgent.StorageService.Domain.Entities;
 using FluentAssertions;
 using NSubstitute;
 

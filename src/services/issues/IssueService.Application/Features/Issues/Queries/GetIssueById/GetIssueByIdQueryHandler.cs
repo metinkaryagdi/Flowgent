@@ -1,10 +1,10 @@
 using AutoMapper;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.Common.Mappings;
-using BitirmeProject.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.Common.Mappings;
+using Flowgent.IssueService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueById;
+namespace Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueById;
 
 public sealed class GetIssueByIdQueryHandler : IRequestHandler<GetIssueByIdQuery, IssueDto?>
 {

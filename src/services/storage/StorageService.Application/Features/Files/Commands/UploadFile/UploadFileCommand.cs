@@ -1,7 +1,7 @@
-using BitirmeProject.StorageService.Application.DTOs;
+using Flowgent.StorageService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.StorageService.Application.Features.Files.Commands.UploadFile;
+namespace Flowgent.StorageService.Application.Features.Files.Commands.UploadFile;
 
 public sealed record UploadFileCommand(
     string FileName,

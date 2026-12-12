@@ -1,7 +1,7 @@
 using System.Collections.ObjectModel;
 using System.Text.Json;
 
-namespace BitirmeProject.AiService.Application.Tools;
+namespace Flowgent.AiService.Application.Tools;
 
 public interface IToolRegistry
 {

@@ -1,7 +1,7 @@
 using AutoMapper;
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Application.Features.Files.Commands.DeleteFile;
-using BitirmeProject.StorageService.Domain.Entities;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.Features.Files.Commands.DeleteFile;
+using Flowgent.StorageService.Domain.Entities;
 using FluentAssertions;
 using NSubstitute;
 using Shared.Abstractions.Exceptions;

@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.ProjectService.Application.Abstractions;
-using BitirmeProject.ProjectService.Application.DTOs;
-using BitirmeProject.ProjectService.Application.Features.Projects.Commands.AddMember;
-using BitirmeProject.ProjectService.Domain.Entities;
-using BitirmeProject.ProjectService.Domain.Enums;
+using Flowgent.ProjectService.Application.Abstractions;
+using Flowgent.ProjectService.Application.DTOs;
+using Flowgent.ProjectService.Application.Features.Projects.Commands.AddMember;
+using Flowgent.ProjectService.Domain.Entities;
+using Flowgent.ProjectService.Domain.Enums;
 using FluentAssertions;
 using NSubstitute;
 using Shared.Abstractions.Exceptions;

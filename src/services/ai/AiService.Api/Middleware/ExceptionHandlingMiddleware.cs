@@ -1,7 +1,7 @@
 using System.Net;
 using System.Text.Json;
 
-namespace BitirmeProject.AiService.Api.Middleware;
+namespace Flowgent.AiService.Api.Middleware;
 
 public sealed class ExceptionHandlingMiddleware
 {

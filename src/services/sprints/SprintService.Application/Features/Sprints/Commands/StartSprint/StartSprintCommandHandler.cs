@@ -1,13 +1,13 @@
 using System.Text.Json;
 using AutoMapper;
-using BitirmeProject.SprintService.Application.Abstractions;
-using BitirmeProject.SprintService.Application.DTOs;
+using Flowgent.SprintService.Application.Abstractions;
+using Flowgent.SprintService.Application.DTOs;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.StartSprint;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.StartSprint;
 
 public sealed class StartSprintCommandHandler : IRequestHandler<StartSprintCommand, SprintDto>
 {

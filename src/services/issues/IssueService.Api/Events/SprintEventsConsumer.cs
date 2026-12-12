@@ -1,8 +1,8 @@
 using System.Text;
 using System.Text.Json;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Domain.Entities;
-using BitirmeProject.IssueService.Infrastructure.Persistence;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Domain.Entities;
+using Flowgent.IssueService.Infrastructure.Persistence;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
@@ -13,7 +13,7 @@ using Shared.Abstractions.Messaging;
 using Shared.Common.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.IssueService.Api.Events;
+namespace Flowgent.IssueService.Api.Events;
 
 public sealed class SprintEventsConsumer : BackgroundService
 {

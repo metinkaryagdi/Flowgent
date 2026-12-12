@@ -1,15 +1,15 @@
 using System.Text.Json;
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Domain.Entities;
-using BitirmeProject.IdentityService.Domain.Enums;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Domain.Enums;
 using MediatR;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.IdentityService.Application.Features.Invites.Commands.SendInvite;
+namespace Flowgent.IdentityService.Application.Features.Invites.Commands.SendInvite;
 
 public sealed class SendInviteCommandHandler : IRequestHandler<SendInviteCommand, InviteDto>
 {

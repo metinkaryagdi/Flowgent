@@ -1,9 +1,9 @@
-using BitirmeProject.StorageService.Application.Abstractions;
-using BitirmeProject.StorageService.Domain.Entities;
-using BitirmeProject.StorageService.Domain.Enums;
+using Flowgent.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Domain.Entities;
+using Flowgent.StorageService.Domain.Enums;
 using Microsoft.EntityFrameworkCore;
 
-namespace BitirmeProject.StorageService.Infrastructure.Persistence;
+namespace Flowgent.StorageService.Infrastructure.Persistence;
 
 public sealed class StorageDbContext : DbContext, IUnitOfWork
 {

@@ -1,4 +1,4 @@
-using BitirmeProject.SprintService.Application.Features.Sprints.Commands.RemoveIssue;
+using Flowgent.SprintService.Application.Features.Sprints.Commands.RemoveIssue;
 using FluentAssertions;
 
 namespace SprintService.UnitTests.Application.Validators;

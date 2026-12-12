@@ -1,13 +1,13 @@
 using System.Text;
-using BitirmeProject.NotificationService.Api.Background;
-using BitirmeProject.NotificationService.Api.Events;
-using BitirmeProject.NotificationService.Api.Events.Handlers;
-using BitirmeProject.NotificationService.Api.Health;
-using BitirmeProject.NotificationService.Api.Hubs;
-using BitirmeProject.NotificationService.Api.Middleware;
-using BitirmeProject.NotificationService.Application.DependencyInjection;
-using BitirmeProject.NotificationService.Infrastructure.DependencyInjection;
-using BitirmeProject.NotificationService.Infrastructure.Persistence;
+using Flowgent.NotificationService.Api.Background;
+using Flowgent.NotificationService.Api.Events;
+using Flowgent.NotificationService.Api.Events.Handlers;
+using Flowgent.NotificationService.Api.Health;
+using Flowgent.NotificationService.Api.Hubs;
+using Flowgent.NotificationService.Api.Middleware;
+using Flowgent.NotificationService.Application.DependencyInjection;
+using Flowgent.NotificationService.Infrastructure.DependencyInjection;
+using Flowgent.NotificationService.Infrastructure.Persistence;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
@@ -85,8 +85,8 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
             ?? throw new InvalidOperationException("Jwt:Secret configuration is required (set Jwt__Secret env var).");
         if (builder.Environment.IsProduction() && secret.Contains("YourSuperSecret"))
             throw new InvalidOperationException("Jwt:Secret is set to the insecure default. Generate a strong 32+ char secret and set Jwt__Secret env var.");
-        var issuer = builder.Configuration["Jwt:Issuer"] ?? "BitirmeProject.IdentityService";
-        var audience = builder.Configuration["Jwt:Audience"] ?? "BitirmeProject.Clients";
+        var issuer = builder.Configuration["Jwt:Issuer"] ?? "Flowgent.IdentityService";
+        var audience = builder.Configuration["Jwt:Audience"] ?? "Flowgent.Clients";
 
         options.TokenValidationParameters = new TokenValidationParameters
         {

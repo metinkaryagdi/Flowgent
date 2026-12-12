@@ -1,6 +1,6 @@
 ﻿using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Commands.AssignRoleToUser;
+namespace Flowgent.IdentityService.Application.Features.Users.Commands.AssignRoleToUser;
 
 public sealed class AssignRoleToUserCommandValidator : AbstractValidator<AssignRoleToUserCommand>
 {

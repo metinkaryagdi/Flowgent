@@ -1,9 +1,9 @@
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
 using MediatR;
 using Microsoft.Extensions.Logging;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.ResendVerification;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.ResendVerification;
 
 public sealed class ResendVerificationCommandHandler : IRequestHandler<ResendVerificationCommand, Unit>
 {

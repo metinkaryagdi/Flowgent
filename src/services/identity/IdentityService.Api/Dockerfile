@@ -4,7 +4,7 @@
 FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 WORKDIR /src
 
-# Build context: BitirmeProject root
+# Build context: repository root
 # T�m solution'� i�eri kopyala
 COPY . .
 

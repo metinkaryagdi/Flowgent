@@ -1,6 +1,6 @@
 using System.Text.Json;
 
-namespace BitirmeProject.AiService.Application.Tools;
+namespace Flowgent.AiService.Application.Tools;
 
 internal static class ToolSchemas
 {

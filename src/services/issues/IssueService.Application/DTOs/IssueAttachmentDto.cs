@@ -1,4 +1,4 @@
-namespace BitirmeProject.IssueService.Application.DTOs;
+namespace Flowgent.IssueService.Application.DTOs;
 
 public sealed class IssueAttachmentDto
 {

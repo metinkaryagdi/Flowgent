@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.NotificationService.Api.Middleware;
+namespace Flowgent.NotificationService.Api.Middleware;
 
 public sealed class ExceptionHandlingMiddleware
 {

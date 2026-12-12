@@ -1,5 +1,5 @@
-using BitirmeProject.NotificationService.Api.Events.Handlers;
-using BitirmeProject.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
+using Flowgent.NotificationService.Api.Events.Handlers;
+using Flowgent.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
 using FluentAssertions;
 using MediatR;
 using Microsoft.Extensions.Logging;

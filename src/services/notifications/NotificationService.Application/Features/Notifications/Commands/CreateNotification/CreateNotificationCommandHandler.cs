@@ -1,15 +1,15 @@
 using AutoMapper;
 using System.Text.Json;
-using BitirmeProject.NotificationService.Application.Abstractions;
-using BitirmeProject.NotificationService.Application.DTOs;
-using BitirmeProject.NotificationService.Domain.Entities;
-using BitirmeProject.NotificationService.Domain.Enums;
+using Flowgent.NotificationService.Application.Abstractions;
+using Flowgent.NotificationService.Application.DTOs;
+using Flowgent.NotificationService.Domain.Entities;
+using Flowgent.NotificationService.Domain.Enums;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
+namespace Flowgent.NotificationService.Application.Features.Notifications.Commands.CreateNotification;
 
 public sealed class CreateNotificationCommandHandler : IRequestHandler<CreateNotificationCommand, NotificationDto>
 {

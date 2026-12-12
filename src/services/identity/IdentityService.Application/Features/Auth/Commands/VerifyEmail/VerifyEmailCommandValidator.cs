@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.IdentityService.Application.Features.Auth.Commands.VerifyEmail;
+namespace Flowgent.IdentityService.Application.Features.Auth.Commands.VerifyEmail;
 
 public sealed class VerifyEmailCommandValidator : AbstractValidator<VerifyEmailCommand>
 {

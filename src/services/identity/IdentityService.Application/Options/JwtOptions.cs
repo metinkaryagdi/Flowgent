@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Application.Options;
+namespace Flowgent.IdentityService.Application.Options;
 
 public sealed class JwtOptions
 {

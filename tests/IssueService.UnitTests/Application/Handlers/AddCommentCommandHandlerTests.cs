@@ -1,8 +1,8 @@
 using AutoMapper;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.AddComment;
-using BitirmeProject.IssueService.Domain.Entities;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.Features.Issues.Commands.AddComment;
+using Flowgent.IssueService.Domain.Entities;
 using FluentAssertions;
 using NSubstitute;
 using Shared.Abstractions.Exceptions;
@@ -43,7 +43,7 @@ public sealed class AddCommentCommandHandlerTests
         var outboxRepository = Substitute.For<IOutboxRepository>();
         var mapper = Substitute.For<IMapper>();
 
-        var issue = new Issue(Guid.NewGuid(), "Title", null, BitirmeProject.IssueService.Domain.Enums.IssuePriority.Low, Guid.NewGuid());
+        var issue = new Issue(Guid.NewGuid(), "Title", null, Flowgent.IssueService.Domain.Enums.IssuePriority.Low, Guid.NewGuid());
         issueRepository.GetByIdAsync(Arg.Any<Guid>(), Arg.Any<CancellationToken>()).Returns(issue);
 
         IssueComment? captured = null;

@@ -1,6 +1,6 @@
-using BitirmeProject.SprintService.Domain.Entities;
+using Flowgent.SprintService.Domain.Entities;
 
-namespace BitirmeProject.SprintService.Application.Abstractions;
+namespace Flowgent.SprintService.Application.Abstractions;
 
 public interface ISprintRepository
 {

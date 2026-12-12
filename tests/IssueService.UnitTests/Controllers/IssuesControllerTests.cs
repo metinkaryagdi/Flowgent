@@ -1,12 +1,12 @@
 using System.Security.Claims;
-using BitirmeProject.IssueService.Api.Controllers;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.AssignIssue;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.ChangeIssueStatus;
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.CreateIssue;
-using BitirmeProject.IssueService.Domain.Entities;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Api.Controllers;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.Features.Issues.Commands.AssignIssue;
+using Flowgent.IssueService.Application.Features.Issues.Commands.ChangeIssueStatus;
+using Flowgent.IssueService.Application.Features.Issues.Commands.CreateIssue;
+using Flowgent.IssueService.Domain.Entities;
+using Flowgent.IssueService.Domain.Enums;
 using FluentAssertions;
 using MediatR;
 using Microsoft.AspNetCore.Http;
@@ -52,7 +52,7 @@ public sealed class IssuesControllerTests
         issueRepository.GetByIdAsync(Arg.Any<Guid>(), Arg.Any<CancellationToken>()).Returns((Issue?)null);
         var controller = new IssuesController(mediator, issueRepository) { ControllerContext = MakeContext() };
         var id = Guid.NewGuid();
-        mediator.Send(Arg.Any<BitirmeProject.IssueService.Application.Features.Issues.Queries.GetIssueById.GetIssueByIdQuery>())
+        mediator.Send(Arg.Any<Flowgent.IssueService.Application.Features.Issues.Queries.GetIssueById.GetIssueByIdQuery>())
             .Returns((IssueDto?)null);
 
         var result = await controller.GetById(id);

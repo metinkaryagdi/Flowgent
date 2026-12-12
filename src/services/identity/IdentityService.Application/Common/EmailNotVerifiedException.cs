@@ -1,4 +1,4 @@
-namespace BitirmeProject.IdentityService.Application.Common;
+namespace Flowgent.IdentityService.Application.Common;
 
 /// <summary>
 /// Thrown when a login attempt is refused because the account's email address has never

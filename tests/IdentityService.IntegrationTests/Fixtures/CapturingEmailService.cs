@@ -1,6 +1,6 @@
 using System.Collections.Concurrent;
 using System.Web;
-using BitirmeProject.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Abstractions;
 
 namespace IdentityService.IntegrationTests.Fixtures;
 

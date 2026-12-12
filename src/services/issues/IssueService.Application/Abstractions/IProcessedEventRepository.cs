@@ -1,6 +1,6 @@
-using BitirmeProject.IssueService.Domain.Entities;
+using Flowgent.IssueService.Domain.Entities;
 
-namespace BitirmeProject.IssueService.Application.Abstractions;
+namespace Flowgent.IssueService.Application.Abstractions;
 
 public interface IProcessedEventRepository
 {

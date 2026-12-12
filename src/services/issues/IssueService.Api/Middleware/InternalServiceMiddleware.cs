@@ -1,4 +1,4 @@
-namespace BitirmeProject.IssueService.Api.Middleware;
+namespace Flowgent.IssueService.Api.Middleware;
 
 public sealed class InternalServiceMiddleware
 {

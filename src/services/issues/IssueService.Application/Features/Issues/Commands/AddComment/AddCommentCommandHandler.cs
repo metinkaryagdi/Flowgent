@@ -1,14 +1,14 @@
 using System.Text.Json;
 using AutoMapper;
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Domain.Entities;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Domain.Entities;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 using Shared.Abstractions.Messaging;
 using Shared.Contracts.Events;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.AddComment;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.AddComment;
 
 public sealed class AddCommentCommandHandler : IRequestHandler<AddCommentCommand, IssueCommentDto>
 {

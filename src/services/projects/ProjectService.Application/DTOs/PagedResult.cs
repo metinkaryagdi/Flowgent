@@ -1,4 +1,4 @@
-namespace BitirmeProject.ProjectService.Application.DTOs;
+namespace Flowgent.ProjectService.Application.DTOs;
 
 public sealed class PagedResult<T>
 {

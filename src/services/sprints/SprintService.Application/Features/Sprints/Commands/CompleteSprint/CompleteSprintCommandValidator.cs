@@ -1,7 +1,7 @@
-using BitirmeProject.SprintService.Domain.Enums;
+using Flowgent.SprintService.Domain.Enums;
 using FluentValidation;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.CompleteSprint;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.CompleteSprint;
 
 public sealed class CompleteSprintCommandValidator : AbstractValidator<CompleteSprintCommand>
 {

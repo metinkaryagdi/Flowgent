@@ -1,5 +1,5 @@
-using BitirmeProject.IssueService.Application.Features.Issues.Commands.CreateIssue;
-using BitirmeProject.IssueService.Domain.Enums;
+using Flowgent.IssueService.Application.Features.Issues.Commands.CreateIssue;
+using Flowgent.IssueService.Domain.Enums;
 using FluentAssertions;
 
 namespace IssueService.UnitTests.Application.Validators;

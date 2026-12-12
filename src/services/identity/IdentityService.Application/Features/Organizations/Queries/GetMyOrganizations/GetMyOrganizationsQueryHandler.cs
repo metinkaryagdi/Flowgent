@@ -1,9 +1,9 @@
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Organizations.Queries.GetMyOrganizations;
+namespace Flowgent.IdentityService.Application.Features.Organizations.Queries.GetMyOrganizations;
 
 public sealed class GetMyOrganizationsQueryHandler
     : IRequestHandler<GetMyOrganizationsQuery, List<OrganizationDto>>

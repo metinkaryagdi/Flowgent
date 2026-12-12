@@ -1,11 +1,11 @@
 using AutoMapper;
-using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.Common;
-using BitirmeProject.IdentityService.Application.DTOs;
-using BitirmeProject.IdentityService.Domain.Entities;
+using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.Common;
+using Flowgent.IdentityService.Application.DTOs;
+using Flowgent.IdentityService.Domain.Entities;
 using MediatR;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Commands.RegisterUser;
+namespace Flowgent.IdentityService.Application.Features.Users.Commands.RegisterUser;
 
 public sealed class RegisterUserCommandHandler
     : IRequestHandler<RegisterUserCommand, UserDto>

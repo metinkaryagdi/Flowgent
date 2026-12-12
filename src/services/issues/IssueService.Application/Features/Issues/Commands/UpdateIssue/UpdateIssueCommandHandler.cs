@@ -1,12 +1,12 @@
-using BitirmeProject.IssueService.Application.Abstractions;
-using BitirmeProject.IssueService.Application.Common.Mappings;
-using BitirmeProject.IssueService.Application.DTOs;
-using BitirmeProject.IssueService.Application.ReadModels;
+using Flowgent.IssueService.Application.Abstractions;
+using Flowgent.IssueService.Application.Common.Mappings;
+using Flowgent.IssueService.Application.DTOs;
+using Flowgent.IssueService.Application.ReadModels;
 using MediatR;
 using Microsoft.Extensions.Caching.Distributed;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.IssueService.Application.Features.Issues.Commands.UpdateIssue;
+namespace Flowgent.IssueService.Application.Features.Issues.Commands.UpdateIssue;
 
 public sealed class UpdateIssueCommandHandler : IRequestHandler<UpdateIssueCommand, IssueDto>
 {

@@ -1,5 +1,5 @@
 using System.Security.Claims;
-using BitirmeProject.NotificationService.Api.Hubs;
+using Flowgent.NotificationService.Api.Hubs;
 using FluentAssertions;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Logging.Abstractions;

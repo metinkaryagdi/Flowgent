@@ -1,8 +1,8 @@
-using BitirmeProject.StorageService.Application.Abstractions;
+using Flowgent.StorageService.Application.Abstractions;
 using MediatR;
 using Shared.Abstractions.Exceptions;
 
-namespace BitirmeProject.StorageService.Application.Features.Files.Commands.DeleteFile;
+namespace Flowgent.StorageService.Application.Features.Files.Commands.DeleteFile;
 
 public sealed class DeleteFileCommandHandler : IRequestHandler<DeleteFileCommand>
 {

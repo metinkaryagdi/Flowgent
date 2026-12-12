@@ -1,9 +1,9 @@
-﻿using BitirmeProject.IdentityService.Application.Abstractions;
-using BitirmeProject.IdentityService.Application.DTOs;
+﻿using Flowgent.IdentityService.Application.Abstractions;
+using Flowgent.IdentityService.Application.DTOs;
 using MediatR;
 using AutoMapper;
 
-namespace BitirmeProject.IdentityService.Application.Features.Users.Queries.GetUserById;
+namespace Flowgent.IdentityService.Application.Features.Users.Queries.GetUserById;
 
 public sealed class GetUserByIdQueryHandler
     : IRequestHandler<GetUserByIdQuery, UserDto?>

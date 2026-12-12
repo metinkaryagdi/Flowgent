@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace BitirmeProject.SprintService.Application.Features.Sprints.Commands.StartSprint;
+namespace Flowgent.SprintService.Application.Features.Sprints.Commands.StartSprint;
 
 public sealed class StartSprintCommandValidator : AbstractValidator<StartSprintCommand>
 {
