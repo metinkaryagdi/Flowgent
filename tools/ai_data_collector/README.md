@@ -1,6 +1,6 @@
 # AI Data Collector (Faz 1)
 
-Fine-tune dataset'i üreten script'ler. Plan: `docs/ai-agent-fine-tuning-plan.md` Faz 1.
+Fine-tune dataset'i üreten script'ler. Plan: `docs/archive/ai-agent-fine-tuning-plan.md` Faz 1.
 
 **Çıktı:** `tools/ai_data_collector/output/*.jsonl` (git-ignored).
 **Hedef boyut:** ~1500 örnek.

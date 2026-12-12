@@ -50,5 +50,5 @@
 - [x] 6.4 Projection replay/rebuild stratejisi (tasarim belgesi)
 
 ## EK NOT
-- 26 Mart 2026 kod taramasinda acik kalan sorunlarin detayli kaydi: `docs/debugging_notes/open_issues_review_2026-03-26.md`
-- Faz 7+ devam plani (acik sorunlar icin): `docs/debugging_notes/task_phase7_onward.md`
+- 26 Mart 2026 kod taramasinda acik kalan sorunlarin detayli kaydi: `docs/archive/debugging_notes/open_issues_review_2026-03-26.md`
+- Faz 7+ devam plani (acik sorunlar icin): `docs/archive/debugging_notes/task_phase7_onward.md`

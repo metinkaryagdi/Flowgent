@@ -1,6 +1,6 @@
 # Kalan Sorunlar Kaydi - 26 Mart 2026
 
-Bu belge, `docs/debugging_notes` altindaki notlar ile mevcut kodun karsilastirilmasi sonucunda halen acik veya kismi kalan sorunlari kaydeder. Tamamlanan fazlar burada tekrar listelenmez; burada sadece kapanmamis veya tam oturmamis basliklar vardir.
+Bu belge, `docs/archive/debugging_notes` altindaki notlar ile mevcut kodun karsilastirilmasi sonucunda halen acik veya kismi kalan sorunlari kaydeder. Tamamlanan fazlar burada tekrar listelenmez; burada sadece kapanmamis veya tam oturmamis basliklar vardir.
 
 ## Genel Sonuc
 
