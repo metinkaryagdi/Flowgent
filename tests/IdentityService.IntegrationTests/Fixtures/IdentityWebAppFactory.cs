@@ -14,8 +14,7 @@ namespace IdentityService.IntegrationTests.Fixtures;
 
 public sealed class IdentityWebAppFactory : WebApplicationFactory<Program>, IAsyncLifetime
 {
-    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder()
-        .WithImage("postgres:16-alpine")
+    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder("postgres:16-alpine")
         .WithDatabase("identity_test")
         .WithUsername("test")
         .WithPassword("test")

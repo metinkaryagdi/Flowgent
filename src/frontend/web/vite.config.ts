@@ -1,3 +1,4 @@
+/// <reference types="vitest/config" />
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
@@ -14,5 +15,10 @@ export default defineConfig({
   plugins: [react()],
   server: {
     watch: usePolling ? { usePolling: true, interval: 400 } : undefined,
+  },
+  test: {
+    // Unit tests only; the Playwright specs under e2e/ run against the live stack.
+    include: ['src/**/*.test.ts'],
+    environment: 'node',
   },
 })

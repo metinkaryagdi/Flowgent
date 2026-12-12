@@ -277,10 +277,16 @@ recovery.
 
 ## Testing
 
-**303 automated tests**, all green: 246 unit tests (command/query handlers, FluentValidation rules, domain behaviour, event consumers, middleware) and 57 integration tests that run against a real PostgreSQL spun up per fixture with Testcontainers — so Docker must be running.
+**330 backend tests**, all green: 260 unit tests (command/query handlers, FluentValidation rules, domain behaviour, event consumers, the outbox publisher's retry/backoff, BFF aggregation, middleware) and 70 integration tests that run against a real PostgreSQL spun up per fixture with Testcontainers — so Docker must be running.
 
 ```bash
 dotnet test tests/tests.sln
+```
+
+The frontend has Vitest unit tests for the session-refresh logic in the API client and for moving issues between sprints on the board:
+
+```bash
+cd src/frontend/web && npm test
 ```
 
 Security-sensitive behaviour has dedicated regression coverage, each verified to

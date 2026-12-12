@@ -25,6 +25,7 @@ import { IssueStatus, IssuePriority } from '../../types';
 import type { IssueBoardItemDto, BoardColumn, BoardResponse, SprintDto, IssueDto } from '../../types';
 import IssueDetailPanel from '../issues/IssueDetailPanel';
 import { useUserLookup } from '../../hooks/useUserLookup';
+import { moveIssueBetweenSprints, SprintMoveError } from './sprintAssignment';
 import styles from './Board.module.css';
 
 // ═════════════════════════════════════
@@ -540,21 +541,11 @@ export default function BoardPage() {
             );
 
         setItemSprint(nextSprintId);
-        // sprint-service refuses to add an issue that still belongs to another sprint,
-        // so a move is "remove from the old one, then add to the new one".
-        let confirmedSprintId = previousSprintId;
         try {
-            if (previousSprintId) {
-                await sprintsApi.removeIssue(previousSprintId, issueId);
-                confirmedSprintId = null;
-            }
-            if (nextSprintId) {
-                await sprintsApi.addIssue(nextSprintId, issueId);
-                confirmedSprintId = nextSprintId;
-            }
+            await moveIssueBetweenSprints(sprintsApi, issueId, previousSprintId, nextSprintId);
             showToast('Sprint güncellendi!');
-        } catch {
-            setItemSprint(confirmedSprintId);
+        } catch (error) {
+            setItemSprint(error instanceof SprintMoveError ? error.confirmedSprintId : previousSprintId);
             showToast('Sprint güncellenirken hata oluştu.', 'error');
         }
     };
