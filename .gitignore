@@ -52,3 +52,6 @@ docs/SAVUNMA_HAZIRLIK.md
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Academic reports (personal data, student numbers) -- kept locally, never committed
+docs/report/
