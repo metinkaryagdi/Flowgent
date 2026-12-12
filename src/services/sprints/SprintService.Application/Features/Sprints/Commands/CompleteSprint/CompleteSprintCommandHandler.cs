@@ -155,7 +155,9 @@ public sealed class CompleteSprintCommandHandler : IRequestHandler<CompleteSprin
         return new OutboxMessage
         {
             EventType = @event.GetType().Name,
-            Payload = JsonSerializer.Serialize(@event),
+            // Serialize with the runtime type: the parameter is typed as the interface,
+            // and System.Text.Json would otherwise write only the interface's members.
+            Payload = JsonSerializer.Serialize(@event, @event.GetType()),
             OccurredOn = @event.OccurredOn
         };
     }
